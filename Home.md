@@ -1,10 +1,6 @@
 # EIC Codesign
 
 Welcome to the Organization wiki! Here we can organize information.
-
-###################################################################### Datasets
-# EIC Codesign
-Welcome to the Organization wiki! Here we can organize information.
 ## Datasets
 Centrally located on LC: ```/usr/workspace/hip/eic```
 ### Training samples
