@@ -9,6 +9,4 @@ Centrally located on LC: ```/usr/workspace/hip/eic```
  ```[Example] Uniform_pi+_0-100GeV_standalone``` | 4 M| $\pi^{+}$| $E \sim U(0,100~\text{GeV})\\\phi \sim U(0,2\pi)\\\theta \sim U(A,B)$ | HCal insert <br/> no EMCal |
 ### Saved models
 ### Results
-## Meeting Notes
-
-## Meeting Notes
+## Meeting Note
