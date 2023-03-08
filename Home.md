@@ -2,7 +2,7 @@
 
 Welcome to the Organization wiki! Here we can organize information.
 ## Datasets
-Centrally located on LC: ```/usr/workspace/hip/eic```
+Centrally located on LC: ```/usr/workspace/hip/eic/```
 ### Training samples
 | Name| Events | Particle|  Kinematics | Detector |
 | -------- | -------- | --------   | -------- |-------- |
