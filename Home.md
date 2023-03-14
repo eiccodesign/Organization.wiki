@@ -1,4 +1,3 @@
 Welcome to the Organization wiki!
-
-Data Description
-Testing Testing Testing
+Information about the simulation data
+1) Files are stored at Borax Cluster : /usr/workspace/hip/eic/log10_uniform_03-23
