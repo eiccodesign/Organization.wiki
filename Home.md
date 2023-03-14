@@ -23,21 +23,55 @@
     <td>log10_pi+_discrete_17deg_100_6k_1</td>
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
-    <td> 100 root files each with 6k events</td>
-    <td>Discrete</td>
+    <td> 100 files each 6k events</td>
+    <td>Discrete Energy </td>
   </tr>
   <tr>
     <td>log10_pi+_discrete_17deg_100_6k_2</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
     <td> 100 files each 6k events</td>
-   <td>Discrete</td>
+   <td>Discrete Energy</td>
   </tr>
 <tr>
     <td>log10_pi+_discrete_17deg_100_6k_3</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
     <td> 100 files each 6k events</td>
-   <td>Discrete</td>
+   <td>Discrete Energy</td>
+  </tr>
+<tr>
+    <td>log10_pi+_Uniform_0-140 GeV_17deg_1</tdA>
+    <td>&pi;<sup>+</sup></td>
+    <td>17 deg</td>
+    <td> 100 files each 6k events</td>
+   <td>Uniform Energy</td>
+  </tr>
+<tr>
+    <td>log10_pi+_Uniform_0-140GeV_17deg_2</tdA>
+    <td>&pi;<sup>+</sup></td>
+    <td>17 deg</td>
+    <td> 100 files each 6k events</td>
+   <td>Uniform Energy</td>
+  </tr>
+<tr>
+    <td>log10_e-_discrete_17deg_1</tdA>
+    <td>&e;<sup>-</sup></td>
+    <td>17 deg</td>
+    <td> 100 files each 10k events</td>
+   <td>Discrete Energy</td>
+  </tr>
+<tr>
+    <td>log10_e-_discrete_17deg_2</tdA>
+    <td>&e;<sup>-</sup></td>
+    <td>17 deg</td>
+    <td> 100 files each 10k events</td>
+   <td>Discrete Energy</td>
   </tr>
 </table>
+
+
+
+
+
+   
