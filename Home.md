@@ -20,13 +20,13 @@
   </tr>
   <tr>
     <td>q</tdA
-    <td>&pi<sup>+</td>
+    <td>&pi<sup>+</sup></td>
     <td>17 deg</td>
     <td> 100 root files each with 6k events</td>
   </tr>
   <tr>
     <td>q</tdA
-    <td>&pi<sup>+</td>
+    <td>&pi<sup>+</sup></td>
     <td>17 deg</td>
     <td> 100 root files each with 6k events</td>
   </tr>
