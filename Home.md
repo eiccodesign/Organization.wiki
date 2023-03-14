@@ -18,6 +18,7 @@
     <th>Energy</th>
     <th></th>
   </tr>
+<td style="background-color: yellow;">Highlighted cell</td>
   <tr>
     <td>log10_pi+_discrete_17deg_100_6k_1</td>
     <td>&pi;<sup>+</sup></td>
@@ -49,6 +50,7 @@
 <tr class="blank_row">
     <td colspan="5"></td>
 </tr>
+<td style="background-color: grey;">Highlighted cell</td>
 <tr>
     <td>log10_pi+_Uniform_0-140 GeV_17deg_1</tdA>
     <td>&pi;<sup>+</sup></td>
