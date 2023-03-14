@@ -15,22 +15,22 @@
     <th>Particle</th>
     <th>Angle</th>
     <th>Events</th>
-<th>Energy</th>
+    <th>Energy</th>
     <th></th>
   </tr>
   <tr>
     <td>q</td>
-    <td>&pi<sup>+</sup></td>
+    <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
     <td> 100 root files each with 6k events</td>
-<td>Discrete</td>
+    <td>Discrete</td>
 
   </tr>
   <tr>
     <td>q<</tdA>
-    <td>&pi<sup>+</sup></td>
+    <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
     <td> 100 files each 6k events</td>
-<td>Discrete</td>
+   <td>Discrete</td>
   </tr>
 </table>
