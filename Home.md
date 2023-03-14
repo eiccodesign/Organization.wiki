@@ -1,14 +1,13 @@
 # Welcome to the Organization wiki!
 ## Information about the simulation data
 * Files are stored at Borax Cluster : /usr/workspace/hip/eic/
-## Files generated 
-* Uniform in log10 both for pi (+) and electron, in discrete energy, at constant angle 17 deg (middle of HCAL acceptance)
-* Uniform in log10 both for pi (+) and electron, in uniform energy, at constant angle 17 deg ( (middle of HCAL acceptance)
-* Uniform in log2 both for pi (+) and electron, in discrete energy, at constant angle 17 deg (middle of HCAL acceptance), and at 2.83 deg (HCAL Insert)
-* Uniform in log2 both for pi (+) and electron, in uniform energy, at constant angle 17 deg ( (middle of HCAL acceptance), and at 2.83 deg (HCAL Insert)
+* There are 2 directories each for log2 and log10  generated files
+> Directory log10_Uniform_03-23, Files are generated in log10 space
+> Directory log2_Uniform_Feb7, Files are generated in log2 space
 
-## Information about Log 10 Files which can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
-### Threre are 3 directories described in table each has 0.6 M events (100 root files each 6k event)
+
+### Information about Log 10 Files which can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
+### Description of different directory is in table below. Files with extension as "_1", "_2" are in same configuration but from different batches of production
 
 <table>
   <tr>
