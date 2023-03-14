@@ -8,10 +8,26 @@
 * Uniform in log2 both for pi (+) and electron, in uniform energy, at constant angle 17 deg ( (middle of HCAL acceptance), and at 2.83 deg (HCAL Insert)
 
 
+
+
 <table>
   <tr>
-    <td>File description</td>
-    <td>Directory</td>
-    <td>Events</td>
+    <th>Directory</th>
+    <th>Particle</th>
+    <th>Angle</th>
+    <th>Events</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>q</tdA
+    <td>&pi<sup>+</td>
+    <td>17 deg</td>
+    <td> 100 root files each with 6k events</td>
+  </tr>
+  <tr>
+    <td>q</tdA
+    <td>&pi<sup>+</td>
+    <td>17 deg</td>
+    <td> 100 root files each with 6k events</td>
   </tr>
 </table>
