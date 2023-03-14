@@ -47,7 +47,7 @@
     <td>Discrete Energy </td>
   </tr>
 <tr class="blank_row">
-    <td colspan="3"></td>
+    <td colspan="5"></td>
 </tr>
 <tr>
     <td>log10_pi+_Uniform_0-140 GeV_17deg_1</tdA>
@@ -92,14 +92,14 @@
 </tr>
 <tr>
     <td>log10_e-_discrete_17deg_1</tdA>
-    <td>e;<sup>-</sup></td>
+    <td>e<sup>-</sup></td>
     <td>17 deg</td>
     <td> 100 files each 10k events</td>
    <td>Discrete Energy</td>
   </tr>
 <tr>
     <td>log10_e-_discrete_17deg_2</tdA>
-    <td>e;<sup>-</sup></td>
+    <td>e<sup>-</sup></td>
     <td>17 deg</td>
     <td> 100 files each 10k events</td>
    <td>Discrete Energy</td>
