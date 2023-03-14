@@ -40,6 +40,13 @@
    <td>Discrete Energy</td>
   </tr>
 <tr>
+    <td>log10_pi+_discrete_17deg_20_20k</td>
+    <td>&pi;<sup>+</sup></td>
+    <td>17 deg</td>
+    <td> 20 files each 20k events</td>
+    <td>Discrete Energy </td>
+  </tr>
+<tr>
     <td>log10_pi+_Uniform_0-140 GeV_17deg_1</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
@@ -54,15 +61,36 @@
    <td>Uniform Energy</td>
   </tr>
 <tr>
+    <td>log10_pi+_100_6k_2-40deg_1</tdA>
+    <td>&pi;<sup>+</sup></td>
+    <td>2 - 40 deg</td>
+    <td> 100 files each 6k events</td>
+   <td>Uniform Energy</td>
+  </tr>
+<tr>
+    <td>log10_pi+_100_6k_2-40deg_2</tdA>
+    <td>&pi;<sup>+</sup></td>
+    <td>2 - 40 deg</td>
+    <td> 100 files each 6k events</td>
+   <td>Uniform Energy</td>
+  </tr>
+<tr>
+    <td>log10_pi+_100_6k_2-40deg_3</tdA>
+    <td>&pi;<sup>+</sup></td>
+    <td>2 - 40 deg</td>
+    <td> 100 files each 6k events</td>
+   <td>Uniform Energy</td>
+  </tr>
+<tr>
     <td>log10_e-_discrete_17deg_1</tdA>
-    <td>&e;<sup>-</sup></td>
+    <td>e;<sup>-</sup></td>
     <td>17 deg</td>
     <td> 100 files each 10k events</td>
    <td>Discrete Energy</td>
   </tr>
 <tr>
     <td>log10_e-_discrete_17deg_2</tdA>
-    <td>&e;<sup>-</sup></td>
+    <td>e;<sup>-</sup></td>
     <td>17 deg</td>
     <td> 100 files each 10k events</td>
    <td>Discrete Energy</td>
