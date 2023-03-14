@@ -6,8 +6,8 @@
 > Directory log2_Uniform_Feb7, Files are generated in log2 space
 
 
-### Information about Log 10 Files which can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
-### Description of different directory is in table below. Files with extension as "_1", "_2" are in same configuration but from different batches of production
+#### Information about Log 10 Files which can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
+* Description of different directory is in table below. Files with extension as "_1", "_2" are in same configuration but from different batches of production
 
 <table>
   <tr>
