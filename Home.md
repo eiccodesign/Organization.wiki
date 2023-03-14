@@ -97,7 +97,6 @@
     <td> 100 files each 10k events</td>
    <td>Discrete Energy</td>
   </tr>
- <tr style="height: 5px;"></tr> <
 <tr>
     <td>log10_e-_discrete_17deg_2</tdA>
     <td>e;<sup>-</sup></td>
