@@ -2,8 +2,8 @@
 ## Information about the simulation data
 * Files are stored at Borax Cluster : /usr/workspace/hip/eic/
 * There are 2 directories each for log2 and log10  generated files
-> Directory log10_Uniform_03-23, Files are generated in log10 space
-> Directory log2_Uniform_Feb7, Files are generated in log2 space
+* Directory log10_Uniform_03-23, Files are generated in log10 space
+* Directory log2_Uniform_Feb7, Files are generated in log2 space
 
 
 #### Information about Log 10 Files which can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
