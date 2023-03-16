@@ -132,6 +132,20 @@
     <td> 100 files each 6k events</td>
     <td>Uniform Energy </td>
   </tr>
+<tr>
+    <td>log10_pi+_uniform_2.83deg_100_6k_2</td>
+    <td>&pi;<sup>+</sup></td>
+    <td>2.83 deg</td>
+    <td> 100 files each 6k events</td>
+    <td>Uniform Energy </td>
+  </tr>
+<tr>
+    <td>log10_pi+_uniform_2.83deg_100_6k_3</td>
+    <td>&pi;<sup>+</sup></td>
+    <td>2.83 deg</td>
+    <td> 100 files each 6k events</td>
+    <td>Uniform Energy </td>
+  </tr>
 
 
    
