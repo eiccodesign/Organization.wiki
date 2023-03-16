@@ -18,7 +18,6 @@
     <th>Energy</th>
     <th></th>
   </tr>
-<td style="background-color: yellow;">Highlighted cell</td>
   <tr>
     <td>log10_pi+_discrete_17deg_100_6k_1</td>
     <td>&pi;<sup>+</sup></td>
@@ -50,7 +49,7 @@
 <tr class="blank_row">
     <td colspan="5"></td>
 </tr>
-<td style="background-color: grey;">Highlighted cell</td>
+<td style="background-color: grey;"></td>
 <tr>
     <td>log10_pi+_Uniform_0-140 GeV_17deg_1</tdA>
     <td>&pi;<sup>+</sup></td>
@@ -116,6 +115,7 @@
 </table>
 
 ### Data for HCAL INSERT 
+* Log 10 Files which can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
 <table>
   <tr>
     <th>Directory</th>
@@ -125,7 +125,6 @@
     <th>Energy</th>
     <th></th>
   </tr>
-<td style="background-color: yellow;">Highlighted cell</td>
   <tr>
     <td>log10_pi+_uniform_2.83deg_100_6k_1</td>
     <td>&pi;<sup>+</sup></td>
