@@ -65,6 +65,13 @@
     <td> 100 files each 6k events</td>
    <td>Uniform Energy</td>
   </tr>
+<tr>
+    <td>log10_pi+_Uniform_0-140GeV_17deg_3</tdA>
+    <td>&pi;<sup>+</sup></td>
+    <td>17 deg</td>
+    <td> 100 files each 6k events</td>
+   <td>Uniform Energy</td>
+  </tr>
 <tr class="blank_row">
     <td colspan="3"></td>
 </tr>
