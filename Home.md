@@ -89,6 +89,13 @@
     <td> 100 files each 6k events</td>
    <td>Uniform Energy</td>
   </tr>
+<tr>
+    <td>log10_pi+_100_6k_2-40deg_4</tdA>
+    <td>&pi;<sup>+</sup></td>
+    <td>2 - 40 deg</td>
+    <td> 100 files each 6k events</td>
+   <td>Uniform Energy</td>
+  </tr>
 <tr class="blank_row">
     <td colspan="3"></td>
 </tr>
@@ -108,8 +115,24 @@
   </tr>
 </table>
 
-
-
+### Data for HCAL INSERT 
+<table>
+  <tr>
+    <th>Directory</th>
+    <th>Particle</th>
+    <th>Angle</th>
+    <th>Events</th>
+    <th>Energy</th>
+    <th></th>
+  </tr>
+<td style="background-color: yellow;">Highlighted cell</td>
+  <tr>
+    <td>log10_pi+_uniform_2.83deg_100_6k_1</td>
+    <td>&pi;<sup>+</sup></td>
+    <td>2.83 deg</td>
+    <td> 100 files each 6k events</td>
+    <td>Uniform Energy </td>
+  </tr>
 
 
    
