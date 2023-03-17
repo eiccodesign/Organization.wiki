@@ -56,21 +56,21 @@
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
     <td> 100 files each 6k events</td>
-   <td>Uniform Energy</td>
+   <td>Continuous Energy</td>
   </tr>
 <tr>
     <td>log10_pi+_Uniform_0-140GeV_17deg_2</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
     <td> 100 files each 6k events</td>
-   <td>Uniform Energy</td>
+   <td>Continuous Energy</td>
   </tr>
 <tr>
     <td>log10_pi+_Uniform_0-140GeV_17deg_3</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
     <td> 100 files each 6k events</td>
-   <td>Uniform Energy</td>
+   <td>Continuous Energy</td>
   </tr>
 <tr class="blank_row">
     <td colspan="3"></td>
@@ -80,28 +80,28 @@
     <td>&pi;<sup>+</sup></td>
     <td>2 - 40 deg</td>
     <td> 100 files each 6k events</td>
-   <td>Uniform Energy</td>
+   <td>Continuous Energy</td>
   </tr>
 <tr>
     <td>log10_pi+_100_6k_2-40deg_2</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>2 - 40 deg</td>
     <td> 100 files each 6k events</td>
-   <td>Uniform Energy</td>
+   <td>Continuous Energy</td>
   </tr>
 <tr>
     <td>log10_pi+_100_6k_2-40deg_3</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>2 - 40 deg</td>
     <td> 100 files each 6k events</td>
-   <td>Uniform Energy</td>
+   <td>Continuous Energy</td>
   </tr>
 <tr>
     <td>log10_pi+_100_6k_2-40deg_4</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>2 - 40 deg</td>
     <td> 100 files each 6k events</td>
-   <td>Uniform Energy</td>
+   <td>Continuous Energy</td>
   </tr>
 <tr class="blank_row">
     <td colspan="3"></td>
@@ -138,21 +138,21 @@
     <td>&pi;<sup>+</sup></td>
     <td>2.83 deg</td>
     <td> 100 files each 6k events</td>
-    <td>Uniform Energy </td>
+    <td>Continuous Energy </td>
   </tr>
 <tr>
     <td>log10_pi+_uniform_2.83deg_100_6k_2</td>
     <td>&pi;<sup>+</sup></td>
     <td>2.83 deg</td>
     <td> 100 files each 6k events</td>
-    <td>Uniform Energy </td>
+    <td>Continuous Energy </td>
   </tr>
 <tr>
     <td>log10_pi+_uniform_2.83deg_100_6k_3</td>
     <td>&pi;<sup>+</sup></td>
     <td>2.83 deg</td>
     <td> 100 files each 6k events</td>
-    <td>Uniform Energy </td>
+    <td>Continuous Energy </td>
   </tr>
 
 
