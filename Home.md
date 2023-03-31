@@ -10,6 +10,7 @@
 4. Once you change it Run `train_block.py` . This saves mean and std and saves process data
 5. Once data is saved you can switch back the above parameters to orginal state and run 
 6. Change the directory of input and output files in `generator.py` file
+7. At UCR files are at: `/media/miguel/Elements/Data_hcali/Data1/log10_Uniform_03-23/`
 
 
 
