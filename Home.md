@@ -1,6 +1,19 @@
 
 ***
 # Welcome to the Organization wiki!
+# Deep Sets Training
+1. Modify the configs/default.yml to give the files, number of files you want to open, batch size 
+2. Reducing the parameter 'num_procs' to 2 allowed me to run the training over 100 epoch with memory issue
+3. If you are running the training for the first time then you should turn following parameters in configs/default.yml file as below
+> > > already_preprocessed: False
+> > > calc_stats: True 
+4. Once you change it Run "train_block.py" . This saves mean and std and saves process data
+5. Once data is saved you can switch back the above parameters to orginal state and run 
+6. Change the directory of input and output files in generator.py file
+
+
+
+
 ## Information about the simulation data
 * Files are stored at Borax Cluster : /usr/workspace/hip/eic/
 * There are 2 directories each for log2 and log10  generated files
@@ -126,8 +139,6 @@
 
 ### Data for HCAL INSERT 
 * Log 10 Files which can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
-
-<div style="position:relative;">
 <table>
   <tr>
     <th>Directory</th>
@@ -159,19 +170,9 @@
     <td>Continuous Energy </td>
   </tr>
 
- <p style="position:absolute; top:0; left:100%;">Text after table</p>
-</div>
 
 
-# Deep Sets
-1. Modify the configs/default.yml to give the files, number of files you want to open, batch size 
-2. Reducing the parameter 'num_procs' to 2 allowed me to run the training over 100 epoch with memory issue
-3. If you are running the training for the first time then you should turn following parameters in configs/default.yml file as below
-> > > already_preprocessed: False
-> > > calc_stats: True 
-4. Once you change it Run "train_block.py" . This saves mean and std and saves process data
-5. Once data is saved you can switch back the above parameters to orginal state and run 
-6. Change the directory of input and output files in generator.py file
+
 
 
    
