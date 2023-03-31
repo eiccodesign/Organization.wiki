@@ -156,8 +156,7 @@
     <td> 100 files each 6k events</td>
     <td>Continuous Energy </td>
   </tr>
-***
-> 
+
 # Deep Sets
 1. Modify the configs/default.yml to give the files, number of files you want to open, batch size 
 2. Reducing the parameter 'num_procs' to 2 allowed me to run the training over 100 epoch with memory issue
@@ -168,6 +167,7 @@
 5. Once data is saved you can switch back the above parameters to orginal state and run 
 6. Change the directory of input and output files in generator.py file
 
-
+***
+> 
    
 
