@@ -15,12 +15,12 @@
 
 
 ## Information about the simulation data
-* Files are stored at Borax Cluster : /usr/workspace/hip/eic/
+* Files are stored at Borax Cluster : `/usr/workspace/hip/eic/`
 * There are 2 directories each for log2 and log10  generated files
-* Directory log10_Uniform_03-23, Files are generated in log10 space
-* Directory log2_Uniform_Feb7, Files are generated in log2 space
+* Directory `log10_Uniform_03-23`, Files are generated in log10 space
+* Directory `log2_Uniform_Feb7`, Files are generated in log2 space
 
-#### Log 10 Files are at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
+#### Log 10 Files are at Borax: `/usr/workspace/hip/eic/log10_Uniform_03-23`
 * Description of different directories is in table below. 
 * For same configuration to have sufficient data files are produced in several batches. Files with extension as "_1", "_2" so on are in same configuration but from different batches of production
 
