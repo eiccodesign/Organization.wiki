@@ -158,16 +158,7 @@
   </tr>
 
 
-***
-# Deep Sets
-1. Modify the configs/default.yml to give the files, number of files you want to open, batch size 
-2. Reducing the parameter 'num_procs' to 2 allowed me to run the training over 100 epoch with memory issue
-3. If you are running the training for the first time then you should turn following parameters in configs/default.yml file as below
-> > > already_preprocessed: False
-> > > calc_stats: True 
-4. Once you change it Run "train_block.py" . This saves mean and std and saves process data
-5. Once data is saved you can switch back the above parameters to orginal state and run 
-6. Change the directory of input and output files in generator.py file
+
 
    
 
