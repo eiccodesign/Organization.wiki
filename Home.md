@@ -1,9 +1,9 @@
 
 ***
 # Welcome to the Organization wiki!
-# Deep Sets Training
-1. Modify the configs/default.yml to give the files, number of files you want to open, batch size 
-2. Reducing the parameter `num_procs` to 2 allowed me to run the training over 100 epoch with memory issue
+# Deep Sets Training (UCR GPU local cluster)
+1. Modify the `configs/default.yml` to give the files, number of files you want to open, batch size 
+2. Reducing the parameter `num_procs` to 2 allowed me to run the training over 100 epochs with memory issue
 3. If you are running the training for the first time then you should turn following parameters in `configs/default.yml` file as below
   * `already_preprocessed: False`
 *   `calc_stats: True` 
