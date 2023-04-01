@@ -2,15 +2,15 @@
 ***
 # Welcome to the Organization wiki!
 # Deep Sets Training (UCR GPU local cluster)
-1. Modify the `configs/default.yml` to give the files, number of files you want to open, batch size 
+1. Modify the `configs/default.yml` ,number of files you want to open `num_procs`, `batch size=2048` 
 2. Reducing the parameter `num_procs` to 2 allowed me to run the training over 100 epochs with memory issue
+1. Modify number of files in training and validation accordingly 
 3. If you are running the training for the first time then you should turn following parameters in `configs/default.yml` file as below
   * `already_preprocessed: False`
 *   `calc_stats: True` 
-4. If Running for the first time make directory `preprocessed_data`
+* make directory `preprocessed_data`
 4. Once you change it Run `train_block.py` . This saves mean and std and saves process data
 5. Once data is saved you can switch back the above parameters to orginal state and run 
-6. Change the directory of input and output files in `generator.py` file
 7. At UCR, files are at: `/media/miguel/Elements/Data_hcali/Data1/log10_Uniform_03-23/`
 
 
