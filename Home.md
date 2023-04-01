@@ -7,6 +7,7 @@
 3. If you are running the training for the first time then you should turn following parameters in `configs/default.yml` file as below
   * `already_preprocessed: False`
 *   `calc_stats: True` 
+4. If Running for the first time make directory `preprocessed_data`
 4. Once you change it Run `train_block.py` . This saves mean and std and saves process data
 5. Once data is saved you can switch back the above parameters to orginal state and run 
 6. Change the directory of input and output files in `generator.py` file
