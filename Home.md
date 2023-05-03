@@ -196,7 +196,20 @@
     <td>Continuous Energy </td>
   </tr>
 
-
+<tr>
+    <td>log10_e-_uniform_2.83deg_100_10k_1</td>
+    <td>e;<sup>-</sup></td>
+    <td>2.83 deg</td>
+    <td> 100 files each 10k events</td>
+    <td>Continuous Energy </td>
+  </tr>
+<tr>
+    <td>log10_e-_uniform_2.83deg_100_10k_2</td>
+    <td>e;<sup>-</sup></td>
+    <td>2.83 deg</td>
+    <td> 100 files each 10k events</td>
+    <td>Continuous Energy </td>
+  </tr>
 
 
 
