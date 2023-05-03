@@ -147,14 +147,14 @@
 </tr>
 <tr>
     <td>log10_pi+_100_10k_10-30deg_1</tdA>
-    <td>e<sup>-</sup></td>
+    <td>&pi;<sup>+</sup></td>
     <td>10 -30 deg</td>
     <td> 100 files each 10k events</td>
    <td>Continuous Energy</td>
   </tr>
 <tr>
     <td>log10_pi+_100_10k_10-30deg_2</tdA>
-    <td>e<sup>-</sup></td>
+    <td>&pi;<sup>+</sup></td>
     <td>10 - 30 deg</td>
     <td> 100 files each 10k events</td>
    <td>Continuous Energy</td>
