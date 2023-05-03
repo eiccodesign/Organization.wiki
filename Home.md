@@ -137,11 +137,6 @@
     <td> 100 files each 10k events</td>
    <td>Discrete Energy</td>
   </tr>
-
-
-
-
-
 <tr class="blank_row">
     <td colspan="3"></td>
 </tr>
@@ -213,7 +208,9 @@
     <td> 100 files each 6k events</td>
     <td>Continuous Energy </td>
   </tr>
-
+<tr class="blank_row">
+    <td colspan="3"></td>
+</tr>
 <tr>
     <td>log10_e-_uniform_2.83deg_100_10k_1</td>
     <td>e<sup>-</sup></td>
