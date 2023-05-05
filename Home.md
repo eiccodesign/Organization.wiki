@@ -227,6 +227,16 @@
   </tr>
 ### Data for HCAL INSERT  +  ECAL + HCAL
 * Log 10 Files which can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
+
+<table>
+  <tr>
+    <th>Directory</th>
+    <th>Particle</th>
+    <th>Angle</th>
+    <th>Events</th>
+    <th>Energy</th>
+    <th></th>
+  </tr>
 <tr class="blank_row">
     <td colspan="3"></td>
 </tr>
