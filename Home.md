@@ -225,7 +225,25 @@
     <td> 100 files each 10k events</td>
     <td>Continuous Energy </td>
   </tr>
-
+### Data for HCAL INSERT  +  ECAL + HCAL
+* Log 10 Files which can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
+<tr class="blank_row">
+    <td colspan="3"></td>
+</tr>
+<tr>
+    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
+    <td>&pi;<sup>+</sup></td>
+    <td>17 deg</td>
+    <td> 100 files each 10k events</td>
+    <td>Continuous Energy </td>
+  </tr>
+<tr>
+    <td>log10_pi+_100_10k_17deg_ECAL_2</td>
+    <td>&pi;<sup>+</sup></td>
+    <td>17 deg</td>
+    <td> 100 files each 10k events</td>
+    <td>Continuous Energy </td>
+  </tr>
 
 
 
