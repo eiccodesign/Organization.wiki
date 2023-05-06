@@ -26,7 +26,8 @@
 * Description of different directories is in table below. 
 * For same configuration to have sufficient data files are produced in several batches. Files with extension as "_1", "_2" so on are in same configuration but from different batches of production
 
-### HCAL FILES
+### HCAL FILES PARTICLE FALLS IN THE HCAL
+* HCAL INSERT  + HCAL ARE IN SIMULATION
 <table>
   <tr>
     <th>Directory</th>
@@ -176,7 +177,7 @@
   </tr>
 </table>
 
-### Data for HCAL INSERT 
+### Data for HCAL INSERT (particle falls in HCAL INSERT ACCEPTANCE (DETECTOR IN SIMULATION HCAL and HCAL INSERT) 
 * Log 10 Files which can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
 <table>
   <tr>
@@ -226,7 +227,7 @@
     <td>Continuous Energy </td>
   </tr>
 </table>
-* Data for HCAL INSERT  +  ECAL + HCAL
+ * Data for HCAL INSERT  +  ECAL + HCAL
 * Log 10 Files which can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
 
 <table>
