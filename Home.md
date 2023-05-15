@@ -13,7 +13,16 @@
 5. Once data is saved you can switch back the above parameters to orginal state and run 
 7. At UCR, files are at: `/media/miguel/Elements/Data_hcali/Data1/log10_Uniform_03-23/`
 
-
+# Running training with HCAL and ECAL data:
+1. Data are at UCR cluster `'/media/miguel/Elements/Data_hcali/Data1/log10_Uniform_03-23/log10_pi+_100_10k_17deg_ECAL_1/'
+2. Change configs/default.yaml
+* change 'data_dir' to reflect the proper path for the ECAL + HCAL data 
+* Change num_features: 4, to total input you want to provide , Here E, X ,Y, Z (4 inputs) 
+* output_dim: 1, change accordingly for energy only regression (set to 1) energy + theta (set to 2)
+3. Change in train_block.py
+* If you want HCAL only data regression pick => from g`enerators` import MPGraphDataGenerator 
+* If you want HCAL + ECAL data regression pick => from `generators_ecal` import MPGraphDataGenerator 
+4. Analyze the predicttion using the notebook `Ecal_hcal_plot_prediction`
 
 
 ## Information about the simulation data
