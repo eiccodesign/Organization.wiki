@@ -23,3 +23,11 @@
 * If you want HCAL only data regression pick => from g`enerators` import MPGraphDataGenerator 
 * If you want HCAL + ECAL data regression pick => from `generators_ecal` import MPGraphDataGenerator 
 4. Analyze the predicttion using the notebook `Ecal_hcal_plot_prediction`
+
+# Running Standalone Inference
+inference.py loads the a model in the results directory, specified by `--results_dir`.
+The standard running script, train_block.py runs inference as the last step, but this is useful for re-running inference by itself, or changing the inference files. Currently, it reads the config file used by the model you are trying to run inference with, but one can add a `--test_dir` flag in the future, to have the model predict on an entirely new dataset, not part of the original train/val/test split.
+
+to run, simply do:
+
+_*python inference.py --resultsdir [directory containing model .index and .data files]*_
