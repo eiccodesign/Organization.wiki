@@ -31,3 +31,8 @@ The standard running script, train_block.py runs inference as the last step, but
 to run, simply do:
 
 _*python inference.py --resultsdir [directory containing model .index and .data files]*_
+
+The inference script also supports a separate `test_dir` file. The model is still loaded from `results_dir`, but the input test files can be specified with this flag, along with the number of test files, `--num_test_files`.
+If the number of test files is not specified, it's grabbed from the config in the results dir. To run inference with a specific test directory:
+
+_*python inference.py --resultsdir [directory containing model .index and .data files] --test_dir [directory containing .root files] --num_test_files [N] *_
