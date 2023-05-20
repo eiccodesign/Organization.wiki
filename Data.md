@@ -223,19 +223,13 @@
   </tr>
 
 <tr>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
+    <td>log10_pi+_152_10k_17deg_ECAL_1</td>
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
     <td> 100 files each 10k events</td>
     <td>Continuous Energy </td>
   </tr>
-<tr>
-    <td>log10_pi+_100_10k_17deg_ECAL_2</td>
-    <td>&pi;<sup>+</sup></td>
-    <td>17 deg</td>
-    <td> 100 files each 10k events</td>
-    <td>Continuous Energy </td>
-  </tr>
+
 <tr class="blank_row">
     <td colspan="3"></td>
 </tr>
