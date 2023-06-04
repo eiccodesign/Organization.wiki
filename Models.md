@@ -12,7 +12,7 @@
   </tr>
 
 <tr>
-    <td colspan="7">HCAL Only (No ECAL infront), Fixed Angle (17 deg), <p>&Pi; <sup>+</sup></p> </td>
+    <td colspan="7">HCAL Only (No ECAL infront), Fixed Angle (17 deg), <p>&pi; <sup>+</sup></p> </td>
   </tr>
 <tr>
     <td rowspan="2">ECAL_HCAL_1output/<br>results_4D_continuous_3Fol_64_e3_4Lay_pp_cut_mse</td>
@@ -24,7 +24,7 @@
     <td>1,000,000</td>
   </tr>
 <tr>
-    <td colspan="7"> HCAL Only (No ECAL infront), Angle (10 - 30 deg), <p>&Pi; <sup>+</sup></p> </td>
+    <td colspan="7">HCAL Only (No ECAL in front), Fixed Angle (17 deg), <p>&Pi; <sup>+</sup></p></td>
   </tr>
  <tr>
     <td>DeepSets_4D_LogUniform_17deg</td>
