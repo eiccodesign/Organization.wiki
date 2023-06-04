@@ -1,5 +1,5 @@
-*  We have two different setting in simulation: Data with HCAL only (no ECAL), and another with ECAL in front of HCAL
-***** HCAL only (No ECAL infront), Fixed Angle (17 deg), pions
+# We have two different setting in simulation: Data with HCAL only (no ECAL), and another with ECAL in front of HCAL
+## HCAL only (No ECAL infront), Fixed Angle (17 deg), pions
 <table>
   <tr>
     <th>Directory</th>
