@@ -1,5 +1,4 @@
 # We have two different setting in simulation: Data with HCAL only (no ECAL), and another with ECAL in front of HCAL
-## HCAL only (No ECAL infront), Fixed Angle (17 deg), pions
 <table>
   <tr>
     <th>Directory</th>
@@ -8,17 +7,16 @@
     <th>Input Type</th>
     <th>Train Loss</th>
     <th>Val Loss</th>
-    <th>N Train Events</th>
+    <th>N Train Events (in Million)</th>
     <th></th>
   </tr>
 
-
 <tr>
-    <th colspan="2">Hello world </th>
+    <th colspan="2">HCAL Only (No ECAL infront), Fixed Angle (17 deg), <p>pions <sup>+</sup></p> </th>
     <th></th>
   </tr>
 <tr>
-    <td rowspan="2">ECAL_HCAL_Final<br>results_4D_continuous_3Fol_64_e3_4Lay_pp_cut_mse</td>
+    <td rowspan="2">ECAL_HCAL_1output/<br>results_4D_continuous_3Fol_64_e3_4Lay_pp_cut_mse</td>
     <td>Deep Sets</td>
     <td>log10_pi+_Uniform_0-140Gev_17deg_1</td>
     <td>Cell 4D, 4 Layers, lr=1e-3</td>
