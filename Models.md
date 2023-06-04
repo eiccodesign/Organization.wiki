@@ -230,17 +230,5 @@ DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE
     <td>1</td>
   </tr>
 DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE 
-
- <tr>
-    <td>DeepSets_4D_LogUniform_17deg</td>
-    <td>Deep Sets, GNN, or DNN</td>
-    <td>log10_pi+_100_10k_10-30deg_1</td>
-    <td>Cell [1-4]D, or N Layers</td>
-    <td> 5e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
- 
-
-  </tr>
 </tr>
   
