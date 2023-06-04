@@ -18,7 +18,7 @@
     <td> 5.1e^-3</td>
     <td>1,000,000</td>
   </tr>
-With HCAL and ECAL
+
 <tr>
     <td>results_4D_continuous_3Fol_64_e3_4Lay_pp_cut_mse</td>
     <td>Deep Sets</td>
