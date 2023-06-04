@@ -24,8 +24,7 @@
     <td>1,000,000</td>
   </tr>
 <tr>
-    <td colspan="7">Hello world </td>
-    <th></th>
+    <td colspan="7"> HCAL Only (No ECAL infront), Angle (10 - 30 deg), <p>&Pi; <sup>+</sup></p> </td>
   </tr>
  <tr>
     <td>DeepSets_4D_LogUniform_17deg</td>
