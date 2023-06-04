@@ -24,7 +24,7 @@
     <td>1</td>
   </tr>
 <tr>
-    <td colspan="8">HCAL Only (No ECAL in front), Fixed Angle (17 deg), <p>&pi; <sup>+</sup></p></td>
+    <td colspan="8">HCAL Only (No ECAL in front), Fixed Angle (17 deg), &pi; <sup>+</sup></td>
   </tr>
  <tr>
     <td>DeepSets_4D_LogUniform_17deg</td>
