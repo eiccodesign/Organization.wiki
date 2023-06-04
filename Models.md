@@ -12,16 +12,6 @@
     <th></th>
   </tr>
 
-  <tr>
-    <td>DeepSets_4D_LogUniform_17deg</td>
-    <td>Deep Sets, GNN, or DNN</td>
-    <td>Name of data file used, should match Data wiki entry</td>
-    <td>Cell [1-4]D, or N Layers</td>
-    <td> 5e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1,000,000</td>
-  </tr>
-
 <tr>
 <tr>
     <th colspan="2">Hello world </th>
@@ -35,5 +25,13 @@
     <td> 5.1e^-3</td>
     <td>1,000,000</td>
   </tr>
-
+ <tr>
+    <td>DeepSets_4D_LogUniform_17deg</td>
+    <td>Deep Sets, GNN, or DNN</td>
+    <td>Name of data file used, should match Data wiki entry</td>
+    <td>Cell [1-4]D, or N Layers</td>
+    <td> 5e^-3</td>
+    <td> 5.1e^-3</td>
+    <td>1,000,000</td>
+  </tr>
   <tr>
