@@ -186,7 +186,7 @@ DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE
   </tr>
 
 
-
+DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE 
 
 <tr>
     <td colspan="7"><strong>ECAL in front of HCAL, Angle (10 -30 deg), &pi; <sup>+</sup> , Regression=Energy and Theta </strong></td>
@@ -229,10 +229,6 @@ DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE
     <td> 5.1e^-3</td>
     <td>1</td>
   </tr>
-
-
-
-
 DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE 
 
  <tr>
