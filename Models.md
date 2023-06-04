@@ -1,3 +1,5 @@
+We have two different setting in simulation: Data with HCAL only (no ECAL), and another with ECAL in front of HCAL
+Case with HCAL only (No ECAL infront),
 <table>
   <tr>
     <th>Directory</th>
