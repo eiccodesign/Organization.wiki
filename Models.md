@@ -26,6 +26,10 @@
     <td> 5.1e^-3</td>
     <td>1,000,000</td>
   </tr>
+<tr>
+    <th colspan="2">Hello world </th>
+    <th></th>
+  </tr>
  <tr>
     <td>DeepSets_4D_LogUniform_17deg</td>
     <td>Deep Sets, GNN, or DNN</td>
@@ -35,4 +39,5 @@
     <td> 5.1e^-3</td>
     <td>1,000,000</td>
  </tr>
+</tr>
   
