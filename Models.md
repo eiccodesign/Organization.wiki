@@ -1,5 +1,5 @@
-* We have two different setting in simulation: Data with HCAL only (no ECAL), and another with ECAL in front of HCAL
-* Case with HCAL only (No ECAL infront),
+*  We have two different setting in simulation: Data with HCAL only (no ECAL), and another with ECAL in front of HCAL
+***** HCAL only (No ECAL infront), Fixed Angle (17 deg), pions
 <table>
   <tr>
     <th>Directory</th>
@@ -11,6 +11,7 @@
     <th>N Train Events</th>
     <th></th>
   </tr>
+
   <tr>
     <td>DeepSets_4D_LogUniform_17deg</td>
     <td>Deep Sets, GNN, or DNN</td>
