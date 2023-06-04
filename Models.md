@@ -23,7 +23,7 @@
   </tr>
 
 <tr>
-    <td>results_4D_continuous_3Fol_64_e3_4Lay_pp_cut_mse</td>
+    <td>ECAL_HCAL_Final/results_4D_continuous_3Fol_64_e3_4Lay_pp_cut_mse</td>
     <td>Deep Sets</td>
     <td>log10_pi+_Uniform_0-140Gev_17deg_1</td>
     <td>Cell 4D, 4 Layers, lr=1e-3</td>
