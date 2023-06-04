@@ -23,7 +23,15 @@
     <td> 5.1e^-3</td>
     <td>1</td>
   </tr>
-
+<tr>
+    <td rowspan="1">HCAL_Only_Fixed_Angle/<br>results_4D_size64_lre3_4Lay_pp_mae</td>
+    <td>Deep Sets</td>
+    <td>log10_pi+_Uniform_0-140Gev_17deg_1</td>
+    <td>4D, MAE </td>
+    <td> 1e^-3</td>
+    <td> 5.1e^-3</td>
+    <td>1</td>
+  </tr>
 <tr>
     <td rowspan="1">HCAL_Only_Fixed_Angle/<br>results_4D_size64_lre3_4Lay_pp_mae_hcali</td>
     <td>Deep Sets</td>
