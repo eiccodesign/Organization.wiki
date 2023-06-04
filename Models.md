@@ -12,7 +12,7 @@
   </tr>
 
 <tr>
-    <th colspan="5">HCAL Only (No ECAL infront), Fixed Angle (17 deg), <p>&Pi <sup>+</sup></p> </th>
+    <th colspan="7">HCAL Only (No ECAL infront), Fixed Angle (17 deg), <p>&Pi <sup>+</sup></p> </th>
     <th></th>
   </tr>
 <tr>
@@ -25,7 +25,7 @@
     <td>1,000,000</td>
   </tr>
 <tr>
-    <th colspan="2">Hello world </th>
+    <th colspan="7">Hello world </th>
     <th></th>
   </tr>
  <tr>
