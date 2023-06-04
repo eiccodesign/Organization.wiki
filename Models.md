@@ -12,7 +12,7 @@
   </tr>
 
 <tr>
-    <td colspan="8">HCAL Only (No ECAL infront), Fixed Angle (17 deg), &pi; <sup>+</sup> </td>
+    <td colspan="8" style="text-align: center;">HCAL Only (No ECAL infront), Fixed Angle (17 deg), &pi; <sup>+</sup> </td>
   </tr>
 <tr>
     <td rowspan="2">ECAL_HCAL_1output/<br>results_4D_continuous_3Fol_64_e3_4Lay_pp_cut_mse</td>
