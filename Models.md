@@ -17,7 +17,7 @@
     <th colspan="2">Hello world </th>
     <th></th>
   </tr>
-</tr>
+<tr>
     <td rowspan="2">ECAL_HCAL_Final<br>results_4D_continuous_3Fol_64_e3_4Lay_pp_cut_mse</td>
     <td>Deep Sets</td>
     <td>log10_pi+_Uniform_0-140Gev_17deg_1</td>
@@ -34,6 +34,5 @@
     <td> 5e^-3</td>
     <td> 5.1e^-3</td>
     <td>1,000,000</td>
-  </tr>
  </tr>
-  <tr>
+  </tr>
