@@ -104,6 +104,34 @@ DONE DONE DONE. DONE. DONE
     <td>1</td>
   </tr>
 
+<tr>
+    <td rowspan="1">ECAL_HCAL_Fixed_angle/<br>results_4D_size128_lre3_4Lay_pp_mse</td>
+    <td>Deep Sets</td>
+    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
+    <td>4D lr=e<sup>-4</sup>, size = 128 </td>
+    <td> 1e^-3</td>
+    <td> 5.1e^-3</td>
+    <td>1</td>
+  </tr>
+
+<tr>
+    <td rowspan="1">ECAL_HCAL_Fixed_angle/<br>results_4D_size128_lre3_8Lay_pp_mse</td>
+    <td>Deep Sets</td>
+    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
+    <td>4D lr=e<sup>-4</sup>, size = 128, 8 layers </td>
+    <td> 1e^-3</td>
+    <td> 5.1e^-3</td>
+    <td>1</td>
+  </tr>
+<tr>
+    <td rowspan="1">ECAL_HCAL_Fixed_angle/<br>results_4D_size64_lre3_8Lay_pp_mse</td>
+    <td>Deep Sets</td>
+    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
+    <td>4D lr=e<sup>-4</sup>, size = 64, 8 layers </td>
+    <td> 1e^-3</td>
+    <td> 5.1e^-3</td>
+    <td>1</td>
+  </tr>
 </tr>
     <td colspan="7" style="text-align: center;"> <strong> HCAL + ECAL, Angle (10-30 deg), &pi; <sup>+</sup> Reg= Energy and Theta</strong></td>
 <tr>
