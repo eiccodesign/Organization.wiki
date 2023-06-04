@@ -25,7 +25,7 @@
     <td>1,000,000</td>
   </tr>
 <tr>
-    <th colspan="7">Hello world </th>
+    <td colspan="7">Hello world </td>
     <th></th>
   </tr>
  <tr>
