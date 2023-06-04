@@ -58,20 +58,6 @@
     <td> 100 files each 6k events</td>
    <td>Continuous Energy</td>
   </tr>
-<tr>
-    <td>log10_pi+_Uniform_0-140GeV_17deg_2</tdA>
-    <td>&pi;<sup>+</sup></td>
-    <td>17 deg</td>
-    <td> 100 files each 6k events</td>
-   <td>Continuous Energy</td>
-  </tr>
-<tr>
-    <td>log10_pi+_Uniform_0-140GeV_17deg_3</tdA>
-    <td>&pi;<sup>+</sup></td>
-    <td>17 deg</td>
-    <td> 100 files each 6k events</td>
-   <td>Continuous Energy</td>
-  </tr>
 <tr class="blank_row">
     <td colspan="3"></td>
 </tr>
@@ -244,6 +230,13 @@
 <tr>
     <td>log10_pi+_100_10k_10-30deg_ECAL_2</td>
     <td>&pi;<sup>+</sup></td>
+    <td>10-30 deg</td>
+    <td> 100 files each 10k events</td>
+    <td>Continuous Energy </td>
+  </tr>
+<tr>
+<td>log10_pi+_100_10k_10-30-deg_ECAL_updated_1</td>
+<td>&pi;<sup>+</sup></td>
     <td>10-30 deg</td>
     <td> 100 files each 10k events</td>
     <td>Continuous Energy </td>
