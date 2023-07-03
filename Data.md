@@ -195,7 +195,7 @@
     <td>Continuous Energy </td>
   </tr>
 </table>
-### Data for HCAL INSERT  +  ECAL + HCAL
+### Data for HCAL  +  ECAL + HCAL
 * Log 10 Files which can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
 
 <table>
@@ -240,4 +240,12 @@
     <td>10-30 deg</td>
     <td> 100 files each 10k events</td>
     <td>Continuous Energy </td>
+  </tr>
+
+<tr>
+<td>log10_pi+_100_6k_10_30deg_ECAL_discrete</td>
+<td>&pi;<sup>+</sup></td>
+    <td>10-30 deg</td>
+    <td> 100 files each 10k events</td>
+    <td>Discrete Energy </td>
   </tr>
