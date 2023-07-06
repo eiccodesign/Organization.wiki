@@ -249,3 +249,11 @@
     <td> 100 files each 10k events</td>
     <td>Discrete Energy </td>
   </tr>
+
+<tr>
+<td>log10_neutron_100_10k_10-30deg_ECAL_continuous</td>
+<td>neutron</td>
+    <td>10-30 deg</td>
+    <td> 260 files each 6k events</td>
+    <td>Continuous Energy </td>
+  </tr>
