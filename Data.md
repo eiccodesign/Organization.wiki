@@ -238,7 +238,7 @@
 <td>log10_pi+_100_10k_10-30-deg_ECAL_updated_1</td>
 <td>&pi;<sup>+</sup></td>
     <td>10-30 deg</td>
-    <td> 100 files each 10k events</td>
+    <td> 164 files each 10k events</td>
     <td>Continuous Energy </td>
   </tr>
 
