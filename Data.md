@@ -314,14 +314,4 @@
     <td>Fixed energy 20 GeV </td>
   </tr>
 
-<tr class="blank_row">
-    <td colspan="3"></td>
-</tr>
-<tr>
-    <td>log10_20GeV_e-_Ecal_Only_20_5k_17deg</td>
-    <td>e;<sup>-</sup></td>
-    <td>17 deg</td>
-    <td> 20 files each 5k events</td>
-    <td>Fixed energy 20 GeV </td>
-  </tr>
 <table>
