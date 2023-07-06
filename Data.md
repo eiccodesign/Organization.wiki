@@ -195,7 +195,7 @@
     <td>Continuous Energy </td>
   </tr>
 </table>
-### Data for HCAL  +  ECAL + HCAL
+### Data for  ECAL + HCAL 
 * Log 10 Files which can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
 
 <table>
@@ -257,7 +257,7 @@
     <td> 260 files each 6k events</td>
     <td>Continuous Energy </td>
   </tr>
-
+<table>
 
 ### Data for computing MIP of ECAL (Data has only ECAL)
 * Constant Energy 20 GeV, can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
@@ -290,3 +290,4 @@
     <td> 20 files each 5k events</td>
     <td>Fixed energy 20 GeV </td>
   </tr>
+<table>
