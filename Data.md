@@ -291,3 +291,37 @@
     <td>Fixed energy 20 GeV </td>
   </tr>
 <table>
+
+
+### Data for computing MIP of HCAL (Data has only HCAL)
+* Constant Energy 20 GeV, can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23
+
+<table>
+  <tr>
+    <th>Directory</th>
+    <th>Particle</th>
+    <th>Angle</th>
+    <th>Events</th>
+    <th>Energy</th>
+    <th></th>
+  </tr>
+
+<tr>
+    <td>log10_20GeV_mu-_Hcal_Only_10_5k_17deg</td>
+    <td>&mu;<sup>-</sup></td>
+    <td>17 deg</td>
+    <td> 10 files each 5k events</td>
+    <td>Fixed energy 20 GeV </td>
+  </tr>
+
+<tr class="blank_row">
+    <td colspan="3"></td>
+</tr>
+<tr>
+    <td>log10_20GeV_e-_Ecal_Only_20_5k_17deg</td>
+    <td>e;<sup>-</sup></td>
+    <td>17 deg</td>
+    <td> 20 files each 5k events</td>
+    <td>Fixed energy 20 GeV </td>
+  </tr>
+<table>
