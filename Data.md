@@ -1,3 +1,15 @@
+HCAL SETUP FOR THE SIMULAITON
+1. ATHENA model `hcal_forward_ATHENA.xml` was adopted. [All XML files used are here](https://github.com/bk806714/generate_data/tree/main/eic/hadron_endcap_copy/compact)
+2. Single layer thickness (2.34 cm) = Absorber (Steel235) thickness (2.0 cm) + Scintillator thickness (0.3 cm) +  Air thickness (0.04) 
+  Steel235 = Fe (99.8%) + C (0.2%), density = 7.85 g/cm3 
+3. Length of hcal = 130.7 cm,
+   55 x 2.34 + 2.0 cm (last layer of steel absorber)
+4. X, Y cell size = 10 x 10 <text>cm&sup2;</text>
+5. Z-min position = 380 cm 
+6. Z-max position= 380 + 2.54 x 55 = 
+
+
+
 ## Information about the simulation data
 * Files are stored at Borax Cluster : `/usr/workspace/hip/eic/`
 * There are 2 directories each for log2 and log10  generated files
