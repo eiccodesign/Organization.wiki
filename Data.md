@@ -6,7 +6,7 @@ HCAL SETUP FOR THE SIMULAITON
    55 x 2.34 + 2.0 cm (last layer of steel absorber)
 4. X, Y cell size = 10 x 10 <text>cm&sup2;</text>
 5. Z-min position = 380 cm 
-6. Z-max position= 380 + 2.54 x 55 = 
+6. Z-max position= 380 + 2.54 x 55 = 508.7 cm
 
 
 
