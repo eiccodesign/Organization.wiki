@@ -1,5 +1,5 @@
 ## HCAL SETUP FOR THE SIMULAITON
-1. ATHENA model `hcal_forward_ATHENA.xml` was adopted. [All XML files used are here](https://github.com/bk806714/generate_data/tree/main/eic/hadron_endcap_copy/compact)
+1. ATHENA model `hcal_forward_ATHENA.xml` was adopted. [[All XML files used are here]
 2. Single layer thickness (2.34 cm) = Absorber (Steel235) thickness (2.0 cm) + Scintillator thickness (0.3 cm) +  Air thickness (0.04) 
   Steel235 = Fe (99.8%) + C (0.2%), density = 7.85 g/<text>cm&sup3;</text> 
 3. Length of hcal = 130.7 cm,
@@ -252,7 +252,7 @@
     <td> 100 files each 10k events</td>
     <td>Continuous Energy </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a> and 
-<a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecalecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a>
+<a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a>
 </td>
   </tr>
 
@@ -265,7 +265,8 @@
     <td>10-30 deg</td>
     <td> 100 files each 10k events</td>
     <td>Continuous Energy </td>
-<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a> and 
+<a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a>
 </td>
   </tr>
 
@@ -275,7 +276,9 @@
     <td>10-30 deg</td>
     <td> 100 files each 10k events</td>
     <td>Continuous Energy </td>
-<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a> and 
+<a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a>
+</td>
   </tr>
 <tr>
 <td>log10_pi+_100_10k_10-30-deg_ECAL_updated_1</td>
@@ -283,7 +286,11 @@
     <td>10-30 deg</td>
     <td> 164 files each 10k events</td>
     <td>Continuous Energy </td>
-  </tr>
+ 
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a> and 
+<a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a>
+</td>
+ </tr>
 
 <tr>
 <td>log10_pi+_100_6k_10_30deg_ECAL_discrete</td>
@@ -291,6 +298,9 @@
     <td>10-30 deg</td>
     <td> 100 files each 10k events</td>
     <td>Discrete Energy </td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a> and 
+<a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a>
+</td>
   </tr>
 
 <tr>
@@ -299,6 +309,9 @@
     <td>10-30 deg</td>
     <td> 260 files each 6k events</td>
     <td>Continuous Energy </td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a> and 
+<a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a>
+</td>
   </tr>
 <table>
 
@@ -321,7 +334,10 @@
     <td>17 deg</td>
     <td> 10 files each 5k events</td>
     <td>Fixed energy 20 GeV </td>
+</td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a>
+</td>
   </tr>
+
 
 <tr class="blank_row">
     <td colspan="3"></td>
@@ -332,6 +348,8 @@
     <td>17 deg</td>
     <td> 20 files each 5k events</td>
     <td>Fixed energy 20 GeV </td>
+</td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a>
+</td>
   </tr>
 <table>
 
@@ -355,6 +373,7 @@
     <td>17 deg</td>
     <td> 10 files each 5k events</td>
     <td>Fixed energy 20 GeV </td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
   </tr>
 
 <table>
