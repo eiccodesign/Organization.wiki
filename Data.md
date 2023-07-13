@@ -30,7 +30,6 @@
     <th>Events</th>
     <th>Energy</th>
     <th>Calo Model</th>
-    <th></th>
   </tr>
   <tr>
     <td>log10_pi+_discrete_17deg_100_6k_1</td>
