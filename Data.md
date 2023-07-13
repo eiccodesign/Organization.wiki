@@ -1,5 +1,5 @@
 ## HCAL SETUP FOR THE SIMULAITON
-1. ATHENA model `hcal_forward_ATHENA.xml` was adopted. [[All XML files used are here]
+1. ATHENA model `hcal_forward_ATHENA.xml` was adopted. Copy of configuration file used can be found [here](https://github.com/bk806714/generate_data/tree/main/eic/hadron_endcap_copy).
 2. Single layer thickness (2.34 cm) = Absorber (Steel235) thickness (2.0 cm) + Scintillator thickness (0.3 cm) +  Air thickness (0.04) 
   Steel235 = Fe (99.8%) + C (0.2%), density = 7.85 g/<text>cm&sup3;</text> 
 3. Length of hcal = 130.7 cm,
