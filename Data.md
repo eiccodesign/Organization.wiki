@@ -325,7 +325,7 @@
     <th>Angle</th>
     <th>Events</th>
     <th>Energy</th>
-    <th></th>
+th>Calo configuration</th>
   </tr>
 
 <tr>
@@ -334,8 +334,7 @@
     <td>17 deg</td>
     <td> 10 files each 5k events</td>
     <td>Fixed energy 20 GeV </td>
-</td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a>
-</td>
+</td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a></td>
   </tr>
 
 
@@ -348,8 +347,7 @@
     <td>17 deg</td>
     <td> 20 files each 5k events</td>
     <td>Fixed energy 20 GeV </td>
-</td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a>
-</td>
+</td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a></td>
   </tr>
 <table>
 
@@ -364,7 +362,7 @@
     <th>Angle</th>
     <th>Events</th>
     <th>Energy</th>
-    <th></th>
+th>Calo configuration</th>
   </tr>
 
 <tr>
