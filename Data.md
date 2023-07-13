@@ -29,6 +29,7 @@
     <th>Angle</th>
     <th>Events</th>
     <th>Energy</th>
+    <th>Calo Model</th>
     <th></th>
   </tr>
   <tr>
@@ -37,6 +38,7 @@
     <td>17 deg</td>
     <td> 100 files each 6k events</td>
     <td>Discrete Energy </td>
+<td> [hcal_forward_ATHENA.xml](https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml)</td>
   </tr>
   <tr>
     <td>log10_pi+_discrete_17deg_100_6k_2</tdA>
@@ -44,6 +46,7 @@
     <td>17 deg</td>
     <td> 100 files each 6k events</td>
    <td>Discrete Energy</td>
+<td> [hcal_forward_ATHENA.xml](https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml)</td>
   </tr>
 <tr>
     <td>log10_pi+_discrete_17deg_100_6k_3</tdA>
