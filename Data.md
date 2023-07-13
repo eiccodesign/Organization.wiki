@@ -325,7 +325,7 @@
     <th>Angle</th>
     <th>Events</th>
     <th>Energy</th>
-th>Calo configuration</th>
+    <th>Calo configuration</th>
   </tr>
 
 <tr>
@@ -349,7 +349,7 @@ th>Calo configuration</th>
     <td>Fixed energy 20 GeV </td>
 </td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a></td>
   </tr>
-<table>
+</table>
 
 
 ### Data for computing MIP of HCAL (Data has only HCAL)
@@ -374,4 +374,4 @@ th>Calo configuration</th>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
   </tr>
 
-<table>
+</table>
