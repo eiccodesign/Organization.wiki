@@ -1,5 +1,6 @@
 The copy of the cofiguration can be found [here ](https://github.com/bk806714/generate_data/tree/main/eic/zdc_config_files): 
-
+Data directory are present at borax cluster:
+At UCR local gpu: /media/miguel/Elements/Data_hcali/Data1/ZDC_data/
 <table>
   <tr>
     <th>Directory</th>
@@ -11,7 +12,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 <th>configuration</th>
   </tr>
   <tr>
-    <td>/media/miguel/Elements/Data_hcali/Data1/ZDC_data/log10_ZDC_neutron_1_300GeV_0_0.5deg_staggered_h3</td>
+    <td>log10_ZDC_neutron_1_300GeV_0_0.5deg_staggered_h3</td>
     <td>neutron</td>
     <td>0 -0.5 deg</td>
     <td> 1.5 million events</td>
