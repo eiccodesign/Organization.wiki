@@ -1,1 +1,22 @@
-ZDC Data
+The copy of the cofiguration can be found [here ](https://github.com/bk806714/generate_data/tree/main/eic/zdc_config_files): 
+
+<table>
+  <tr>
+    <th>Directory</th>
+    <th>Particle</th>
+    <th>Angle</th>
+    <th>Events</th>
+    <th>Energy</th>
+<th>Readout</th>
+<th>configuration</th>
+  </tr>
+  <tr>
+    <td>/media/miguel/Elements/Data_hcali/Data1/ZDC_data/log10_ZDC_neutron_1_300GeV_0_0.5deg_staggered_h3</td>
+    <td>neutron</td>
+    <td>0 -0.5 deg</td>
+    <td> 1.5 million events</td>
+    <td>Continuous energy 1 -300 GeV </td>
+<td>staggered_h3</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h3.xml</a></td>
+</tr>
+</table>
