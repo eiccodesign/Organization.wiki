@@ -18,6 +18,6 @@ At UCR local gpu: /media/miguel/Elements/Data_hcali/Data1/ZDC_data/
     <td> 1.5 million events</td>
     <td>Continuous energy 1 -300 GeV </td>
 <td>staggered_h3</td>
-<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h3.xml</a></td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h3.xml"</a></td>
 </tr>
 </table>
