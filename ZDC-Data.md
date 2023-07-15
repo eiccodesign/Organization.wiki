@@ -1,5 +1,5 @@
 The copy of the cofiguration can be found [here ](https://github.com/bk806714/generate_data/tree/main/eic/zdc_config_files): 
-Data directory are present at borax cluster:
+Data directory are present at borax cluster: /usr/workspace/hip/eic/log10_Uniform_03-23/ZDC_data/
 At UCR local gpu: /media/miguel/Elements/Data_hcali/Data1/ZDC_data/
 <table>
   <tr>
@@ -27,7 +27,7 @@ At UCR local gpu: /media/miguel/Elements/Data_hcali/Data1/ZDC_data/
     <td>0 -0.5 deg</td>
     <td> 1.8 million events</td>
     <td>Continuous energy 1 -300 GeV </td>
-<td>staggered_h3</td>
+<td>unstaggered</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_unstaggered.xml">zdc_unstaggered</a></td>
 </a></td>
 </tr>
