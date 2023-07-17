@@ -16,7 +16,7 @@ At UCR local gpu: /media/miguel/Elements/Data_hcali/Data1/ZDC_data/
     <td>neutron</td>
     <td>0 -0.5 deg</td>
     <td> 1.5 million events</td>
-    <td>Continuous energy 1 -300 GeV </td>
+    <td>Continuous energy 10 -300 GeV </td>
 <td>staggered_h3</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h3.xml">zdc_staggered_h3</a></td>
 </a></td>
@@ -26,11 +26,32 @@ At UCR local gpu: /media/miguel/Elements/Data_hcali/Data1/ZDC_data/
     <td>neutron</td>
     <td>0 -0.5 deg</td>
     <td> 1.8 million events</td>
-    <td>Continuous energy 1 -300 GeV </td>
+    <td>Continuous energy 10 -300 GeV </td>
 <td>unstaggered</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_unstaggered.xml">zdc_unstaggered</a></td>
 </a></td>
 </tr>
 
+ </tr>
+  <tr>
+    <td>log10_ZDC_neutron_1_300GeV_discrete_0_0.5deg_staggered_h3</td>
+    <td>neutron</td>
+    <td>0 -0.5 deg</td>
+    <td> 0.75 million events</td>
+    <td>Continuous energy 10 -300 GeV </td>
+<td>staggered_h3</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h3.xml">zdc_staggered_h3</a></td>
+</a></td>
+</tr>
+<tr>
+    <td>log10_ZDC_neutron_1_300GeV_discrete_0_0.5deg_unstaggered</td>
+    <td>neutron</td>
+    <td>0 -0.5 deg</td>
+    <td> 0.75 million events</td>
+    <td>Continuous energy 10 -300 GeV </td>
+<td>unstaggered</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_unstaggered.xml">zdc_unstaggered</a></td>
+</a></td>
+</tr>
 
 </table>
