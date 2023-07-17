@@ -62,7 +62,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td> 1 million events</td>
     <td> Continuous energy 10 GeV - 300 GeV </td>
 <td>5 cm x 5 cm squares</td>
-<td><a href="https://github.com/rymilton/eic_endcap_insert/commit/960320f03ad1991334306f4e9f6240149fcefd27">zdc_squares</a></td>
+<td><a href="https://github.com/rymilton/eic_endcap_insert/commit/960320f03ad1991334306f4e9f6240149fcefd27">zdc_square_readout</a></td>
 </a></td>
 </tr>
 
@@ -73,7 +73,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td> 1 million events</td>
     <td> Discrete energy 4 GeV - 256 GeV (2^N GeV)</td>
 <td>5 cm x 5 cm squares</td>
-<td><a href="https://github.com/rymilton/eic_endcap_insert/commit/960320f03ad1991334306f4e9f6240149fcefd27">zdc_squares</a></td>
+<td><a href="https://github.com/rymilton/eic_endcap_insert/commit/960320f03ad1991334306f4e9f6240149fcefd27">zdc_square_readout</a></td>
 </a></td>
 </tr>
 
