@@ -1,6 +1,6 @@
 The copy of the cofiguration can be found [here ](https://github.com/bk806714/generate_data/tree/main/eic/zdc_config_files): 
-Data directory are present at borax cluster: /usr/workspace/hip/eic/log10_Uniform_03-23/ZDC_data/
-At UCR local gpu: /media/miguel/Elements/Data_hcali/Data1/ZDC_data/
+* Data directory are present at borax cluster: /usr/workspace/hip/eic/log10_Uniform_03-23/ZDC_data/
+* At UCR local gpu: /media/miguel/Elements/Data_hcali/Data1/ZDC_data/
 <table>
   <tr>
     <th>Directory</th>
