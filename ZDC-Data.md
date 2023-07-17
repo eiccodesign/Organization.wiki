@@ -2,7 +2,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 * Data directory are present at borax cluster: /usr/workspace/hip/eic/log10_Uniform_03-23/ZDC_data/
 * At UCR local gpu: /media/miguel/Elements/Data_hcali/Data1/ZDC_data/
 * For discrete generated Energy bin =[10, 11, 12, 13, 14, 16, 17, 19, 21, 24, 26, 29, 32, 35, 39, 43, 47, 52, 57, 63, 70, 77, 85,\
-             93, 103, 114, 125, 138, 152, 168, 185, 204, 225, 248, 274, 302]
+             93, 103, 114, 125, 138, 152, 168, 185, 204, 225, 248, 274, 302] GeV
 <table>
   <tr>
     <th>Directory</th>
@@ -14,7 +14,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 <th>configuration</th>
   </tr>
   <tr>
-    <td>log10_ZDC_neutron_1_300GeV_continuous_0_0.5deg_staggered_h3</td>
+    <td>log10_ZDC_neutron_10_300GeV_continuous_0_0.5deg_staggered_h3</td>
     <td>neutron</td>
     <td>0 -0.5 deg</td>
     <td> 1.5 million events</td>
@@ -24,7 +24,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 </a></td>
 </tr>
 <tr>
-    <td>log10_ZDC_neutron_1_300GeV_continuous_0_0.5deg_unstaggered</td>
+    <td>log10_ZDC_neutron_10_300GeV_continuous_0_0.5deg_unstaggered</td>
     <td>neutron</td>
     <td>0 -0.5 deg</td>
     <td> 1.8 million events</td>
@@ -36,7 +36,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 
  </tr>
   <tr>
-    <td>log10_ZDC_neutron_1_300GeV_discrete_0_0.5deg_staggered_h3</td>
+    <td>log10_ZDC_neutron_10_300GeV_discrete_0_0.5deg_staggered_h3</td>
     <td>neutron</td>
     <td>0 -0.5 deg</td>
     <td> 0.75 million events</td>
@@ -46,7 +46,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 </a></td>
 </tr>
 <tr>
-    <td>log10_ZDC_neutron_1_300GeV_discrete_0_0.5deg_unstaggered</td>
+    <td>log10_ZDC_neutron_10_300GeV_discrete_0_0.5deg_unstaggered</td>
     <td>neutron</td>
     <td>0 -0.5 deg</td>
     <td> 0.75 million events</td>
