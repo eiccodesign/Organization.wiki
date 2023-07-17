@@ -1,6 +1,6 @@
 The copy of the cofiguration can be found [here ](https://github.com/bk806714/generate_data/tree/main/eic/zdc_config_files): 
 * Data directory are present at borax cluster: /usr/workspace/hip/eic/log10_Uniform_03-23/ZDC_data/
-* At UCR local gpu: /media/miguel/Elements/Data_hcali/Data1/ZDC_data/
+* At UCR local gpu: /media/miguel/Elements/zdc_data/
 * For discrete generated Energy bin =[10, 11, 12, 13, 14, 16, 17, 19, 21, 24, 26, 29, 32, 35, 39, 43, 47, 52, 57, 63, 70, 77, 85,\
              93, 103, 114, 125, 138, 152, 168, 185, 204, 225, 248, 274, 302] GeV
 <table>
