@@ -1,7 +1,7 @@
 The copy of the cofiguration can be found [here ](https://github.com/bk806714/generate_data/tree/main/eic/zdc_config_files): 
 * Data directory are present at borax cluster: /usr/workspace/hip/eic/log10_Uniform_03-23/ZDC_data/
 * At UCR local gpu: /media/miguel/Elements/zdc_data/
-* For discrete generated Energy bin =[10, 11, 12, 13, 14, 16, 17, 19, 21, 24, 26, 29, 32, 35, 39, 43, 47, 52, 57, 63, 70, 77, 85,\
+* For log10discrete generated Energy bin = [10, 11, 12, 13, 14, 16, 17, 19, 21, 24, 26, 29, 32, 35, 39, 43, 47, 52, 57, 63, 70, 77, 85,\
              93, 103, 114, 125, 138, 152, 168, 185, 204, 225, 248, 274, 302] GeV
 <table>
   <tr>
@@ -14,21 +14,21 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 <th>configuration</th>
   </tr>
   <tr>
-    <td>log10_ZDC_neutron_10_300GeV_continuous_0_0.5deg_staggered_h3</td>
+    <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h3</td>
     <td>neutron</td>
-    <td>0 -0.5 deg</td>
+    <td>0.0 deg -0.5 deg</td>
     <td> 1.5 million events</td>
-    <td>Continuous energy 10 -300 GeV </td>
+    <td>Continuous energy 10 - 300 GeV </td>
 <td>staggered_h3</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h3.xml">zdc_staggered_h3</a></td>
 </a></td>
 </tr>
 <tr>
-    <td>log10_ZDC_neutron_10_300GeV_continuous_0_0.5deg_unstaggered</td>
+    <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_unstaggered</td>
     <td>neutron</td>
-    <td>0 -0.5 deg</td>
+    <td>0.0 deg - 0.5 deg</td>
     <td> 1.8 million events</td>
-    <td>Continuous energy 10 -300 GeV </td>
+    <td>Continuous energy 10 - 300 GeV </td>
 <td>unstaggered</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_unstaggered.xml">zdc_unstaggered</a></td>
 </a></td>
@@ -36,27 +36,27 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 
  </tr>
   <tr>
-    <td>log10_ZDC_neutron_10_300GeV_discrete_0_0.5deg_staggered_h3</td>
+    <td>zdc_neutron_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h3</td>
     <td>neutron</td>
-    <td>0 -0.5 deg</td>
+    <td>0.0 deg - 0.5 deg</td>
     <td> 0.75 million events</td>
-    <td>Discrete energy 10 -300 GeV </td>
+    <td>Discrete energy 10 - 300 GeV </td>
 <td>staggered_h3</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h3.xml">zdc_staggered_h3</a></td>
 </a></td>
 </tr>
 <tr>
-    <td>log10_ZDC_neutron_10_300GeV_discrete_0_0.5deg_unstaggered</td>
+    <td>zdc_neutron_log10discrete_10GeV-300GeV_0.0deg-0.5deg_unstaggered</td>
     <td>neutron</td>
-    <td>0 -0.5 deg</td>
+    <td>0.0 deg - 0.5 deg</td>
     <td> 0.75 million events</td>
-    <td>Discrete energy 10 -300 GeV </td>
+    <td>Discrete energy 10 - 300 GeV </td>
 <td>unstaggered</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_unstaggered.xml">zdc_unstaggered</a></td>
 </a></td>
 </tr>
 <tr>
-    <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_square_06-05</td>
+    <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_square_07-05</td>
     <td>neutron</td>
     <td>0.0 deg - 0.5 deg</td>
     <td> 1 million events</td>
@@ -67,7 +67,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 </tr>
 
 <tr>
-    <td>zdc_neutron_log2discrete_4GeV-256GeV_0.0deg-0.5deg_square_06-05</td>
+    <td>zdc_neutron_log2discrete_4GeV-256GeV_0.0deg-0.5deg_square_07-05</td>
     <td>neutron</td>
     <td>0.0 deg - 0.5 deg</td>
     <td> 1 million events</td>
