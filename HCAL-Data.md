@@ -411,6 +411,7 @@ Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL
     <td>10 - 30  deg</td>
     <td> 42 files</td>
     <td>Discrete </td>
+<td>a
 href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
   </tr>
 </table>
