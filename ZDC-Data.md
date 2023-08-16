@@ -65,6 +65,16 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 <td><a href="https://github.com/rymilton/eic_endcap_insert/commit/960320f03ad1991334306f4e9f6240149fcefd27">zdc_square_readout</a></td>
 </a></td>
 </tr>
+<tr>
+    <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_07_23</td>
+    <td>neutron</td>
+    <td>0.0 deg - 0.5 deg</td>
+    <td> 1.5 million events</td>
+    <td> Continuous energy 10 GeV - 300 GeV </td>
+<td>staggered_h4</td>
+<td><a href="href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">staggered_h4</a></td>
+</a></td>
+</tr>
 
 <tr>
     <td>zdc_neutron_log2discrete_4GeV-256GeV_0.0deg-0.5deg_square_07-05</td>
