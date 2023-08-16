@@ -72,7 +72,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td> 1.5 million events</td>
     <td> Continuous energy 10 GeV - 300 GeV </td>
 <td>staggered_h4</td>
-<td><a href="href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">staggered_h4</a></td>
+<td><a href="href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
 </a></td>
 </tr>
 
