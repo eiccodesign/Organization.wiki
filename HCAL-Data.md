@@ -71,6 +71,17 @@ Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
   </tr>
 
+<tr>
+    <td>hcal_only_pi0_log10continuous_1GeV-150GeV_10deg-30deg_08-20-23</td>
+    <td>&pi;<sup>0</sup></td>
+    <td>10 - 30  deg</td>
+<td>Only HCAL</td>
+    <td>1.5 Million events</td>
+    <td>Continuous </td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
+
+
+
 </table>
 
 
