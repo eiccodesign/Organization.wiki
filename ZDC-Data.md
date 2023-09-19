@@ -45,6 +45,17 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 </a></td>
 </tr>
 
+<tr>
+    <td>zdc_neutron_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_08_29</td>
+    <td>neutron</td>
+    <td>0.0 deg - 0.5 deg</td>
+    <td> 0.6 million events</td>
+    <td>Continuous energy 10 - 300 GeV </td>
+<td>staggered_h4</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
+</a></td>
+</tr>
+
  </tr>
   
 <tr>
@@ -77,8 +88,8 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td>0.0 deg - 0.5 deg</td>
     <td> 1.2 million events</td>
     <td>Continuous energy 10 - 300 GeV </td>
-<td>staggered_h3</td>
-<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h3.xml">zdc_staggered_h3</a></td>
+<td>staggered_h4</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h3.xml">zdc_staggered_h4</a></td>
 </a></td>
 </tr>
 
