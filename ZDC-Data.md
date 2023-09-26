@@ -36,7 +36,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 </tr>
 <tr>
     <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_unstaggered_08_26</td>
-    <td>neutron (Fe ZDC) </td>
+    <td>neutron (ZDC Fe) </td>
     <td>0.0 deg - 0.5 deg</td>
     <td> 1.8 million events</td>
     <td>Continuous energy 10 - 300 GeV </td>
@@ -47,7 +47,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 
 <tr>
     <td>zdc_neutron_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_08_29</td>
-    <td>neutron (Fe ZDC)</td>
+    <td>neutron (ZDC Fe)</td>
     <td>0.0 deg - 0.5 deg</td>
     <td> 0.6 million events</td>
     <td>Discrete energy 10 - 300 GeV </td>
@@ -60,7 +60,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
   
 <tr>
     <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_square_07-05</td>
-    <td>neutron (Fe ZDC)</td>
+    <td>neutron (ZDC Fe)</td>
     <td>0.0 deg - 0.5 deg</td>
     <td> 1 million events</td>
     <td> Continuous energy 10 GeV - 300 GeV </td>
@@ -72,7 +72,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 
 <tr>
     <td>zdc_neutron_log2discrete_4GeV-256GeV_0.0deg-0.5deg_square_07-05</td>
-    <td>neutron (Fe ZDC)</td>
+    <td>neutron (ZDC Fe)</td>
     <td>0.0 deg - 0.5 deg</td>
     <td> 1 million events</td>
     <td> Discrete energy 4 GeV - 256 GeV (2^N GeV)</td>
