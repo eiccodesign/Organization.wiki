@@ -94,7 +94,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 </tr>
 
 <tr>
-    <td>zdc_Pb_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_09_23</td>
+    <td>zdc_Pb_neutron_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_09_23</td>
     <td> neutron (ZDC Pb)</td>
     <td>0.0 deg - 0.5 deg</td>
     <td> 0.5 million events</td>
