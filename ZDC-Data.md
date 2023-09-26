@@ -6,7 +6,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 <table>
   <tr>
     <th>Directory</th>
-    <th>Particle</th>
+    <th>Particle and absorber</th>
     <th>Angle</th>
     <th>Events</th>
     <th>Energy</th>
@@ -15,7 +15,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 
 <tr>
     <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_08_18</td>
-    <td>neutron</td>
+    <td>neutron (ZDC Fe)</td>
     <td>0.0 deg - 0.5 deg</td>
     <td> 1.5 million events</td>
     <td> Continuous energy 10 GeV - 300 GeV </td>
@@ -26,7 +26,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
   </tr>
   <tr>
     <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h3_08-23-23</td>
-    <td>neutron</td>
+    <td>neutron (ZDC Fe)</td>
     <td>0.0 deg -0.5 deg</td>
     <td> 1.5 million events</td>
     <td>Continuous energy 10 - 300 GeV </td>
