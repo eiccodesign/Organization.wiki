@@ -19,6 +19,17 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td> 1.5 million events</td>
     <td> Continuous energy 1 GeV - 150 GeV </td>
 <td>staggered_h4</td>
-<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/calice_Fe_hcal.xml">CALICE SETUP</a></td>
+</a></td>
+</tr>
+
+<tr>
+    <td>calice_Fe_log10continuous_Size_equal_to_ECCE_HCAL_10_30deg_1_90Gev_09_20</td>
+    <td>neutron CALICE (38 Fe layers) </td>
+    <td>10.0 deg - 30 deg</td>
+    <td> 1.5 million events</td>
+    <td> Discrete energy 1 GeV - 150 GeV </td>
+<td>staggered_h4</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/calice_Fe_hcal.xml">CALICE SETUP</a></td>
 </a></td>
 </tr>
