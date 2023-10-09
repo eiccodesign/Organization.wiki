@@ -1,5 +1,4 @@
-The copy of the cofiguration can be found [here ](https://github.com/bk806714/generate_data/tree/main/eic/zdc_config_files): 
-* Data directory are present at borax cluster: /usr/workspace/hip/eic/zdc_data/
+The copy of the cofiguration can be found [here ](https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/calice_Fe_hcal.xml): 
 * At UCR local gpu: /media/miguel/Elements/calice_sim_data/
 
 <table>
