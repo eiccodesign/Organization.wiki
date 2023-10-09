@@ -1,0 +1,24 @@
+The copy of the cofiguration can be found [here ](https://github.com/bk806714/generate_data/tree/main/eic/zdc_config_files): 
+* Data directory are present at borax cluster: /usr/workspace/hip/eic/zdc_data/
+* At UCR local gpu: /media/miguel/Elements/calice_sim_data/
+
+<table>
+  <tr>
+    <th>Directory</th>
+    <th>Particle and absorber</th>
+    <th>Angle</th>
+    <th>Events</th>
+    <th>Energy</th>
+<th>Readout</th>
+<th>configuration</th>
+
+<tr>
+    <td>calice_Fe_log10continuous_Size_equal_to_ECCE_HCAL_10_30deg_1_90Gev_09_20</td>
+    <td>neutron CALICE (38 Fe layers) </td>
+    <td>10.0 deg - 30 deg</td>
+    <td> 1.5 million events</td>
+    <td> Continuous energy 1 GeV - 150 GeV </td>
+<td>staggered_h4</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
+</a></td>
+</tr>
