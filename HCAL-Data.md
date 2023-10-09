@@ -99,10 +99,20 @@ Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
 
 
+<tr>
+    <td>insert_pi+_log10continuous_1GeV-150GeV_2.3deg-4.25deg_10-3-23</td>
+    <td>&pi;<sup>+</sup>10 w + 54 Fe</td>
+    <td>2.3 - 4.25  deg</td>
+    <td>ECAL + HCAL</td>
+    <td>1. 2 Million events</td>
+    <td>Continuous </td>
+<td><a href="https://github.com/eiccodesign/eic_geometry/tree/5cc7c7492e76041627b2ff1cb862c6fc90143830">eic_geometry</a></td>
+
+
 
 <tr>
     <td>hcal+ecal_pi+_log10discrete_1GeV-150GeV_2.3deg-4.25deg_10-05-23</td>
-    <td>&pi;<sup>+</sup></td>
+    <td>&pi;<sup>+</sup>10 w + 54 Fe</td>
     <td>2.3 - 4.25  deg</td>
     <td>ECAL + HCAL</td>
     <td>0.5 Million events</td>
