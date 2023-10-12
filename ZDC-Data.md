@@ -12,6 +12,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <th>Energy</th>
 <th>Readout</th>
 <th>configuration</th>
+<th>QA Plots</th>
 
 <tr>
     <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_08_18</td>
