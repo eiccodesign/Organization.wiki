@@ -23,6 +23,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 <td>staggered_h4</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
 </a></td>
+<td<a href="https://drive.google.com/drive/u/1/folders/1AXu8oJOQ3XkcejgxGjtJF-9G9MvQ-F6j">QA plots</a></td></a></td>
 </tr>
   </tr>
   <tr>
