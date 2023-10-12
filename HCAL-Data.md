@@ -49,7 +49,7 @@ Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL
     <td>1.1 Million events</td>
     <td>Continuous </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
-<td><a href="">QAPlots</a></td>
+<td><a href="https://drive.google.com/file/d/1n7IBgVko7C7RT6cMKOI0aKe3r9lXYP9a/view?usp=drive_link">QAPlots</a></td>
   </tr>
 
 <tr>
@@ -60,6 +60,7 @@ Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL
     <td> 0.5 million </td>
     <td>Discrete </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
+<td><a href="https://drive.google.com/file/d/1JqCoi6NCxlKiiSfn-gOs48bBj9jO9Saj/view?usp=drive_link">QAPlots</a></td>
   </tr>
 
 
