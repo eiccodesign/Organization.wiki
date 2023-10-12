@@ -46,6 +46,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 <td>unstaggered</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_unstaggered.xml">zdc_unstaggered</a></td>
 </a></td>
+<td><a href="https://drive.google.com/file/d/16kfrix1mjvEAKeCrmRHftePAYHY7uF3Z/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 <tr>
