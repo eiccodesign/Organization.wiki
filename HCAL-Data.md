@@ -35,11 +35,11 @@ Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL
     <th>Directory</th>
     <th>Particle</th>
     <th>Angle</th>
-<th>Calo configuration</th>
+    <th>Calo config</th>
     <th>Events</th>
     <th>Energy</th>
-   <th><Calorimeter></th>
-<th>QAPlots</th>
+   <th><Config Files></th>
+   <th><QAPlots></th>
   </tr>
 <tr>
     <td>hcal_pi+_log10continuous_1GeV-150GeV_10deg-30deg_07-21-23</td>
