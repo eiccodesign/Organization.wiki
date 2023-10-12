@@ -37,7 +37,7 @@ Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL
     <th>Angle</th>
     <th>Events</th>
     <th>Energy</th>
-   <Calorimeter>
+   <th><Calorimeter></th>
 <th>Calo configuration</th>
 <th>QAPlots</th>
   </tr>
