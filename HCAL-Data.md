@@ -39,6 +39,7 @@ Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL
     <th>Energy</th>
    <Calorimeter>
 <th>Calo configuration</th>
+<th>QAPlots</th>
   </tr>
 <tr>
     <td>hcal_pi+_log10continuous_1GeV-150GeV_10deg-30deg_07-21-23</td>
@@ -48,6 +49,7 @@ Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL
     <td>1.1 Million events</td>
     <td>Continuous </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
+<td><a href="">QAPlots</a></td>
   </tr>
 
 <tr>
