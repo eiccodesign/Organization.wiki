@@ -110,20 +110,38 @@ Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL
     <td>1. 2 Million events</td>
     <td>Continuous </td>
 <td><a href="https://github.com/eiccodesign/eic_geometry/tree/5cc7c7492e76041627b2ff1cb862c6fc90143830">eic_geometry</a></td>
-
+<td><a href="https://drive.google.com/file/d/1HOmo4c80OUbwzuRetX2FdRsq6zjp0QNq/view?usp=drive_link">QAPlots</a></td>
 
 
 <tr>
-    <td>hcal+ecal_pi+_log10discrete_1GeV-150GeV_2.3deg-4.25deg_10-05-23</td>
+    <td>insert_pi+_log10discrete_1GeV-150GeV_2.3deg-4.25deg_10-05-23</td>
     <td>&pi;<sup>+</sup>10 w + 54 Fe</td>
     <td>2.3 - 4.25  deg</td>
     <td>ECAL + HCAL</td>
     <td>0.5 Million events</td>
     <td>Discrete </td>
 <td><a href="https://github.com/eiccodesign/eic_geometry/tree/5cc7c7492e76041627b2ff1cb862c6fc90143830">eic_geometry</a></td>
+<td><a href="https://drive.google.com/file/d/1G5qXs1pleCOvDmsJ9eIB0QEbcgULWDx3/view?usp=drive_link">QAPlots</a></td>
 
+<tr>
+    <td>insert_64Fe_pi+_log10continuous_1GeV-150GeV_2.3deg-4.25deg_10-8-23</td>
+    <td>&pi;<sup>+</sup>0 w + 64 Fe</td>
+    <td>2.3 - 4.25  deg</td>
+    <td>ECAL + HCAL</td>
+    <td>1. 2 Million events</td>
+    <td>Continuous </td>
+<td><a href="https://github.com/eiccodesign/eic_geometry/tree/5cc7c7492e76041627b2ff1cb862c6fc90143830">eic_geometry</a></td>
+<td><a href="https://drive.google.com/file/d/1Jv03K8XHisR_XK1RqcBcz7XNI28IV96N/view?usp=drive_link">QAPlots</a></td>
 
-
+<tr>
+    <td>insert_64Fe_pi+_log10discrete_1GeV-150GeV_2.3deg-4.25deg_10-8-23</td>
+    <td>&pi;<sup>+</sup>0 w + 64 Fe</td>
+    <td>2.3 - 4.25  deg</td>
+    <td>ECAL + HCAL</td>
+    <td>0.5 Million events</td>
+    <td>Discrete </td>
+<td><a href="https://github.com/eiccodesign/eic_geometry/tree/5cc7c7492e76041627b2ff1cb862c6fc90143830">eic_geometry</a></td>
+<td><a href="https://drive.google.com/file/d/13Xlyo18g7o_VpZWY8PncdIOP-sRs_juV/view?usp=drive_link">QAPlots</a></td>
 
 </table>
 
