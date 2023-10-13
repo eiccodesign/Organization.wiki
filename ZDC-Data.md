@@ -112,7 +112,7 @@ td><a href="https://drive.google.com/file/d/1T4r2VdF57ESRA13KQ6iyA-X2kmKPFdyU/vi
 td><a href="https://drive.google.com/file/d/1iJpgH-q2OELv_JNlQ08-oWQ6wu7i7Qjx/view?usp=drive_link">QA plots</a></td></a></td>
 </a></td>
 </tr>
-----------------------------
+----------------------------------------------------------
 <tr>
     <td>zdc_pi0_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_10_23</td>
     <td>&pi;<sup>0</sup>  (ZDC Fe)</td>
@@ -124,7 +124,7 @@ td><a href="https://drive.google.com/file/d/1iJpgH-q2OELv_JNlQ08-oWQ6wu7i7Qjx/vi
 </a></td>
 <td><a href="">QA plots</a></td></a></td>
 </tr>
-
+-------------------------------------------------------
   <tr>
     <td>zdc_pi0_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_10_12</td>
     <td>&pi;<sup>0</sup> (ZDC Fe)</td>
