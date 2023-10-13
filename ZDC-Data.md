@@ -112,7 +112,30 @@ td><a href="https://drive.google.com/file/d/1T4r2VdF57ESRA13KQ6iyA-X2kmKPFdyU/vi
 td><a href="https://drive.google.com/file/d/1iJpgH-q2OELv_JNlQ08-oWQ6wu7i7Qjx/view?usp=drive_link">QA plots</a></td></a></td>
 </a></td>
 </tr>
-
+----------------------------
+<tr>
+    <td>zdc_pi0_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_10_23</td>
+    <td>&pi<sup>0</sup>  (ZDC Fe)</td>
+    <td>0.0 deg - 0.5 deg</td>
+    <td> 1.5 million events</td>
+    <td> Continuous energy 10 GeV - 300 GeV </td>
+<td>staggered_h4</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
+</a></td>
+<td><a href="">QA plots</a></td></a></td>
+</tr>
+  </tr>
+  <tr>
+    <td></td>
+    <td>&pi<sup>0</sup> (ZDC Fe)</td>
+    <td>0.0 deg -0.5 deg</td>
+    <td> 0.7 million events</td>
+    <td>Continuous energy 10 - 300 GeV </td>
+<td>staggered_h4</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h3</a></td>
+</a></td>
+<td><a href="">QA plots</a></td></a></td>
+</tr>
 
 
 </tr>
