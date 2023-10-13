@@ -124,7 +124,7 @@ td><a href="https://drive.google.com/file/d/1iJpgH-q2OELv_JNlQ08-oWQ6wu7i7Qjx/vi
 </a></td>
 <td><a href="">QA plots</a></td></a></td>
 </tr>
-  </tr>
+
   <tr>
     <td></td>
     <td>&pi;<sup>0</sup> (ZDC Fe)</td>
