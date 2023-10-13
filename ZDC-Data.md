@@ -115,7 +115,7 @@ td><a href="https://drive.google.com/file/d/1iJpgH-q2OELv_JNlQ08-oWQ6wu7i7Qjx/vi
 ----------------------------
 <tr>
     <td>zdc_pi0_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_10_23</td>
-    <td>&pi<sup>0</sup>  (ZDC Fe)</td>
+    <td>&pi;<sup>0</sup>  (ZDC Fe)</td>
     <td>0.0 deg - 0.5 deg</td>
     <td> 1.5 million events</td>
     <td> Continuous energy 10 GeV - 300 GeV </td>
@@ -127,7 +127,7 @@ td><a href="https://drive.google.com/file/d/1iJpgH-q2OELv_JNlQ08-oWQ6wu7i7Qjx/vi
   </tr>
   <tr>
     <td></td>
-    <td>&pi<sup>0</sup> (ZDC Fe)</td>
+    <td>&pi;<sup>0</sup> (ZDC Fe)</td>
     <td>0.0 deg -0.5 deg</td>
     <td> 0.7 million events</td>
     <td>Continuous energy 10 - 300 GeV </td>
