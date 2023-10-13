@@ -25,7 +25,8 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 </a></td>
 <td><a href="https://drive.google.com/file/d/19BbHsAuz70IET8bT2-pc6k-Z87IRfBGC/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
-  </tr>
+ 
+
   <tr>
     <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h3_08-23-23</td>
     <td>neutron (ZDC Fe)</td>
@@ -37,6 +38,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 </a></td>
 <td><a href="https://drive.google.com/file/d/1dv7vZlKs0nZtQeo7linbnskmJRbwKiOl/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
+
 <tr>
     <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_unstaggered_08_26</td>
     <td>neutron (ZDC Fe) </td>
@@ -60,8 +62,6 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 </a></td>
 <td><a href="https://drive.google.com/file/d/1rNt459JNPtFcb1H5GwjojEhoGWsOgy52/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
-
- </tr>
   
 <tr>
     <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_square_07-05</td>
@@ -135,9 +135,6 @@ td><a href="https://drive.google.com/file/d/1iJpgH-q2OELv_JNlQ08-oWQ6wu7i7Qjx/vi
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h3</a></td>
 </a></td>
 <td><a href="https://drive.google.com/file/d/1nQ6zQDu520WjdrjuStAnDgU6iTi3x2Oa/view?usp=drive_link">QA plots</a></td></a></td>
-</tr>
-
-
 </tr>
 
 </table>
