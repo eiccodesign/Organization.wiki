@@ -117,7 +117,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td> Continuous energy 10 GeV - 300 GeV </td>
 <td>staggered_h4</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
-<td><a href="https://drive.google.com/file/d/12-PHwz_81cY47eBphOBwaO8rJvntxoJQ/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1FdLiK7ja6ERQZDa_uwIhFqUcwvwlxIuM/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 <tr>
@@ -128,7 +128,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
  <td>Continuous energy 10 - 300 GeV </td>
 <td>staggered_h4</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h3</a></td>
-<td><a href="https://drive.google.com/file/d/1MC_DrZ-J9tyGYufot727Id4gKz5aA2ig/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/17XZewdLP4bR2iZ4dbHuCQCJGOuZ8f41E/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 </table>
