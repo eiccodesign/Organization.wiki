@@ -43,45 +43,47 @@ Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL
   </tr>
 <tr>
     <td>hcal_pi+_log10continuous_1GeV-150GeV_10deg-30deg_07-21-23</td>
-    <td>&pi;<sup>+</sup>( 4 w + 60 Fe</td>
+    <td>&pi;<sup>+</sup>4 W + 60 Fe</td>
     <td>10 - 30  deg</td>
 <td>ECAL+HCAL</td>
     <td>1.1 Million events</td>
     <td>Continuous </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
-<td><a href="https://drive.google.com/file/d/1n7IBgVko7C7RT6cMKOI0aKe3r9lXYP9a/view?usp=drive_link">QAPlots</a></td>
+<td><a href="https://drive.google.com/file/d/1KWsRqxMr6bcA4_7Cxp07wPd6UhCZHGWq/view?usp=drive_link">QAPlots</a></td>
   </tr>
 
 <tr>
     <td>hcal_pi+_log10discrete_1GeV-150GeV_10deg-30deg_07-23-23</td>
-    <td>&pi;<sup>+</sup>( 4 w + 60 Fe</td>
+    <td>&pi;<sup>+</sup>4 W + 60 Fe</td>
     <td>10 - 30  deg</td>
 <td>ECAL+HCAL</td>
     <td> 0.5 million </td>
     <td>Discrete </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
-<td><a href="https://drive.google.com/file/d/1JqCoi6NCxlKiiSfn-gOs48bBj9jO9Saj/view?usp=drive_link">QAPlots</a></td>
+<td><a href="https://drive.google.com/file/d/1iF6XCtuh5RwMz8EKijbI-l1zosAhXS_W/view?usp=drive_link">QAPlots</a></td>
   </tr>
 
 
 <tr>
     <td>hcal_only_pi+_log10continuous_1GeV-150GeV_10deg-30deg_08-16-23</td>
-    <td>&pi;<sup>+</sup>( 4 w + 60 Fe</td>
+    <td>&pi;<sup>+</sup> 4 W + 60 Fe</td>
     <td>10 - 30  deg</td>
 <td>Only HCAL</td>
     <td>1.5 Million events</td>
     <td>Continuous </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
+<td><a href="https://drive.google.com/file/d/1iFdeE5n1xAdAnvl2a0KqjH81djVlHNKW/view?usp=drive_link">QAPlots</a></td>
   </tr>
 
 <tr>
     <td>hcal_only_pi0_log10continuous_1GeV-150GeV_10deg-30deg_08-20-23</td>
-    <td>&pi;<sup>0</sup>( 4 w + 60 Fe)</td>
+    <td>&pi;<sup>0</sup> 4 W + 60 Fe</td>
     <td>10 - 30  deg</td>
 <td>Only HCAL</td>
     <td>1.5 Million events</td>
     <td>Continuous </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
+<td><a href="https://drive.google.com/file/d/19OodZDuU9QMiA4L-zh8cagcVebk9Vhmh/view?usp=drive_link">QAPlots</a></td>
 
 <tr>
     <td>hcal_ecal_ECCE_64Fe_pi+_log10continuous_1GeV-150GeV_10deg-30deg_09-27-23</td>
