@@ -105,7 +105,7 @@ Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL
     <td>1.5 Million events</td>
     <td>Continuous </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
-<td><a href="https://drive.google.com/file/d/1fnQNFw0pVjjimLEC3EOI-zWAL9tVBEIp/view?usp=drive_link">QAPlots</a></td>
+<td><a href="https://drive.google.com/file/d/1HG2p0a0VzDwVpJ7-uN3clQU4x6BzhBSG/view?usp=drive_link">QAPlots</a></td>
 <tr>
     <td>hcal_ecal_ECCE_64Fe_pi+_log10discrete_1GeV-150GeV_10deg-30deg_09-29-23</td>
     <td>&pi;<sup>+</sup> 0W + 64 Fe</td>
