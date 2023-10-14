@@ -22,8 +22,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td> Continuous energy 10 GeV - 300 GeV </td>
 <td>staggered_h4</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
-</a></td>
-<td><a href="https://drive.google.com/file/d/19BbHsAuz70IET8bT2-pc6k-Z87IRfBGC/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1QKqnEHs8evjMmBzG4HLvcGaSS4XCYJae/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
  
 
@@ -35,8 +34,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td>Continuous energy 10 - 300 GeV </td>
 <td>staggered_h3</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h3.xml">zdc_staggered_h3</a></td>
-</a></td>
-<td><a href="https://drive.google.com/file/d/1dv7vZlKs0nZtQeo7linbnskmJRbwKiOl/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/10XzInlhYfmAEP7izG8FTseWIfst1C7ij/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 <tr>
@@ -47,7 +45,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td>Continuous energy 10 - 300 GeV </td>
 <td>unstaggered</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_unstaggered.xml">zdc_unstaggered</a></td>
-<td><a href="https://drive.google.com/file/d/1QKqnEHs8evjMmBzG4HLvcGaSS4XCYJae/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1yGaKd0b-zPGIQsJzCmKDDuLbC5Y9yO2N/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 <tr>
@@ -58,7 +56,6 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td>Discrete energy 10 - 300 GeV </td>
 <td>staggered_h4</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
-
 <td><a href="https://drive.google.com/file/d/1DzWSJn9IFDgNUOzCTXIRS9UC3NvzMZwa/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
   
