@@ -71,7 +71,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td> Continuous energy 10 GeV - 300 GeV </td>
 <td>5 cm x 5 cm squares</td>
 <td><a href="https://github.com/rymilton/eic_endcap_insert/commit/960320f03ad1991334306f4e9f6240149fcefd27">zdc_square_readout</a></td>
-<td><a href="https://drive.google.com/file/d/1lNrx8dHSX9nFSL7gCTf_TjYfVTJHgN--/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1JrJXr3z6a0aQoBafue8GYAqIGwjHXHOx/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 
@@ -83,7 +83,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td> Discrete energy 4 GeV - 256 GeV (2^N GeV)</td>
 <td>5 cm x 5 cm squares</td>
 <td><a href="https://github.com/rymilton/eic_endcap_insert/commit/960320f03ad1991334306f4e9f6240149fcefd27">zdc_square_readout</a></td>
-<td><a href="https://drive.google.com/file/d/1iJpgH-q2OELv_JNlQ08-oWQ6wu7i7Qjx/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1Nq6KrYNF3bPQPW-MW93cLHWZBmhU-E3H/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 
@@ -95,7 +95,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td>Continuous energy 10 - 300 GeV </td>
 <td>staggered_h4</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
-<td><a href="https://drive.google.com/file/d/1T4r2VdF57ESRA13KQ6iyA-X2kmKPFdyU/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1IlogFEXL5WsUfusct3sWUqQHizOD5_US/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 <tr>
@@ -106,7 +106,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td>Discrete energy 10 - 300 GeV </td>
 <td>staggered_h4</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
-<td><a href="https://drive.google.com/file/d/1iJpgH-q2OELv_JNlQ08-oWQ6wu7i7Qjx/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1ksLM3HTt-u4uWKvw-KVbEfD7t3DUAIkr/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 <tr>
