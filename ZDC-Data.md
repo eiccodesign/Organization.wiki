@@ -47,8 +47,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td>Continuous energy 10 - 300 GeV </td>
 <td>unstaggered</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_unstaggered.xml">zdc_unstaggered</a></td>
-</a></td>
-<td><a href="https://drive.google.com/file/d/16kfrix1mjvEAKeCrmRHftePAYHY7uF3Z/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1QKqnEHs8evjMmBzG4HLvcGaSS4XCYJae/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 <tr>
@@ -59,8 +58,8 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td>Discrete energy 10 - 300 GeV </td>
 <td>staggered_h4</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
-</a></td>
-<td><a href="https://drive.google.com/file/d/1rNt459JNPtFcb1H5GwjojEhoGWsOgy52/view?usp=drive_link">QA plots</a></td></a></td>
+
+<td><a href="https://drive.google.com/file/d/1DzWSJn9IFDgNUOzCTXIRS9UC3NvzMZwa/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
   
 <tr>
@@ -71,7 +70,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td> Continuous energy 10 GeV - 300 GeV </td>
 <td>5 cm x 5 cm squares</td>
 <td><a href="https://github.com/rymilton/eic_endcap_insert/commit/960320f03ad1991334306f4e9f6240149fcefd27">zdc_square_readout</a></td>
-<td><a href="https://drive.google.com/file/d/1JrJXr3z6a0aQoBafue8GYAqIGwjHXHOx/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1ObbR64GnPweEN1G1xREoA32HzADAR16x/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 
@@ -83,7 +82,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td> Discrete energy 4 GeV - 256 GeV (2^N GeV)</td>
 <td>5 cm x 5 cm squares</td>
 <td><a href="https://github.com/rymilton/eic_endcap_insert/commit/960320f03ad1991334306f4e9f6240149fcefd27">zdc_square_readout</a></td>
-<td><a href="https://drive.google.com/file/d/1Nq6KrYNF3bPQPW-MW93cLHWZBmhU-E3H/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1HiHTa-P1uaBPdo1N1hpqgjWk5Kx2Aucq/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 
