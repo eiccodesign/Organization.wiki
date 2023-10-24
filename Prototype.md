@@ -13,8 +13,8 @@
 
 <tr>
     <td>prototype_log10continuous_pi0_1GeV-300GeV_1.61deg-1.67deg_10-19-23</td>
-<td>&pi;<sup>0</sup>  (ZDC Fe)</td>
-    <td>1.61 deg - 1.67 deg</td>
+<td>&pi;<sup>0</sup> </td>
+    <td>[1.61 - 1.67] deg</td>
     <td> 1.6 million events</td>
     <td> Continuous energy 1 GeV - 300 GeV </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/prototype.xml">Prototype xml</a></td>
@@ -22,3 +22,37 @@
 </tr>
 
 
+<tr>
+    <td>prototype_log10discrete_pi0_1GeV-300GeV_1.61deg-1.67deg_10-19-23</td>
+<td>&pi;<sup>0</sup> </td>
+    <td>[1.61 - 1.67] deg</td>
+    <td> 0.6 million events</td>
+    <td> Discrete energy 1 GeV - 300 GeV </td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/prototype.xml">Prototype xml</a></td>
+<td><a href="">QA plots</a></td></a></td>
+</tr>
+
+
+
+
+
+<tr>
+    <td>prototype_log10continuous_gamma_1GeV-300GeV_1.61deg-1.67deg_10-19-23</td>
+<td>&gamma; </td>
+    <td>[1.61 - 1.67] deg</td>
+    <td> 1.6 million events</td>
+    <td> Continuous energy 1 GeV - 300 GeV </td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/prototype.xml">Prototype xml</a></td>
+<td><a href="">QA plots</a></td></a></td>
+</tr>
+
+
+<tr>
+    <td>prototype_log10discrete_gamma_1GeV-300GeV_1.61deg-1.67deg_10-19-23</td>
+<td>&gamma; </td>
+    <td>[1.61 - 1.67] deg</td>
+    <td> 0.7 million events</td>
+    <td> Discrete energy 1 GeV - 300 GeV </td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/prototype.xml">Prototype xml</a></td>
+<td><a href="">QA plots</a></td></a></td>
+</tr>
