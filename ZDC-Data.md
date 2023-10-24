@@ -140,7 +140,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 </tr>
 
 <tr>
-<td></td>
+<td>zdc_data/zdc_gamma_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_10_14</td>
 <td>&gamma;(ZDC Fe)</td>
 <td>0.0 deg -0.5 deg</td>
 <td> 0.7 million events</td>
