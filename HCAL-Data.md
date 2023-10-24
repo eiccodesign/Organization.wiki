@@ -31,8 +31,8 @@
 Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL_Files/
 ## Some saved models (graphnet) for reproducing it later on:
 Config: HCAL (4W + 60Fe), ECAL in front of HCAL, Input 4D, Output 2D, model= Graphet
-####  Model path at local UCR GPU: /media/miguel/Elements/ECCE_HCAL/ECCE_ECAL_HCAL_model_theta_10-30/new_models_1Doutput_09-08/results_4D_output2D_hcal_4W_60Fe_graphnet_FromMyDir/ECCE_20231017-1224_graphnet_4D
-## Data Used: hcal_pi+_log10continuous_1GeV-150GeV_10deg-30deg_07-21-23
+#####  Model path at local UCR GPU: /media/miguel/Elements/ECCE_HCAL/ECCE_ECAL_HCAL_model_theta_10-30/new_models_1Doutput_09-08/results_4D_output2D_hcal_4W_60Fe_graphnet_FromMyDir/ECCE_20231017-1224_graphnet_4D
+##### Data Used: hcal_pi+_log10continuous_1GeV-150GeV_10deg-30deg_07-21-23
 
 ****** ECCE is our default configuration *************
 <table>
