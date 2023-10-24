@@ -18,7 +18,7 @@
     <td> 1.6 million events</td>
     <td> Continuous energy 1 GeV - 300 GeV </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/prototype.xml">Prototype xml</a></td>
-<td><a href="">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1z8dVMDJ-Bx6sYM4ryYFDXjoMdFgvs9oT/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 
@@ -29,7 +29,7 @@
     <td> 0.6 million events</td>
     <td> Discrete energy 1 GeV - 300 GeV </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/prototype.xml">Prototype xml</a></td>
-<td><a href="">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1j2QIuNWM272ClBHPrBEgSFA1xknIwBq0/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 
@@ -43,7 +43,7 @@
     <td> 1.6 million events</td>
     <td> Continuous energy 1 GeV - 300 GeV </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/prototype.xml">Prototype xml</a></td>
-<td><a href="">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1NHt0dPkErjwEduEKFEfRva--KulhjV0C/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 
@@ -54,5 +54,5 @@
     <td> 0.7 million events</td>
     <td> Discrete energy 1 GeV - 300 GeV </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/prototype.xml">Prototype xml</a></td>
-<td><a href="">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1M3CLn7ij7duXkVCI5Q6YxT1kCdtKymUi/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
