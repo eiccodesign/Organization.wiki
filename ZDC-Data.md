@@ -1,8 +1,12 @@
 The copy of the cofiguration can be found [here ](https://github.com/bk806714/generate_data/tree/main/eic/zdc_config_files): 
 * Data directory are present at borax cluster: /usr/workspace/hip/eic/zdc_data/
 * At UCR local gpu: /media/miguel/Elements/zdc_data/
-* For log10discrete generated Energy bin = [10, 11, 12, 13, 14, 16, 17, 19, 21, 24, 26, 29, 32, 35, 39, 43, 47, 52, 57, 63, 70, 77, 85,\
-             93, 103, 114, 125, 138, 152, 168, 185, 204, 225, 248, 274, 302] GeV
+## Some saved models (graphnet) for reproducing it later on:
+Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet, Events with theta <4 mrad were selected
+#####  Model path at local UCR GPU:
+/media/miguel/Elements/bishnu/zdc_models/results_4D_output2D_ZDC_64Fe_graphnet_FromMyDir_theta_lt4/ECCE_20231014-1641_graphnet_4D
+##### Data Used: zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_08_18
+
 <table>
   <tr>
     <th>Directory</th>
