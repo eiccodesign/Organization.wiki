@@ -1,1 +1,24 @@
-hello
+* At UCR local gpu: /media/miguel/Elements/zdc_data/
+* For log10discrete generated Energy bin = [10, 11, 12, 13, 14, 16, 17, 19, 21, 24, 26, 29, 32, 35, 39, 43, 47, 52, 57, 63, 70, 77, 85,\
+             93, 103, 114, 125, 138, 152, 168, 185, 204, 225, 248, 274, 302] GeV
+<table>
+  <tr>
+    <th>Directory</th>
+    <th>Particle and absorber</th>
+    <th>Angle</th>
+    <th>Events</th>
+    <th>Energy</th>
+<th>configuration</th>
+<th>QA Plots</th>
+
+<tr>
+    <td>prototype_log10continuous_pi0_1GeV-300GeV_1.61deg-1.67deg_10-19-23</td>
+    <td> </td>
+    <td>1.61 deg - 1.67 deg</td>
+    <td> 1.6 million events</td>
+    <td> Continuous energy 1 GeV - 300 GeV </td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/prototype.xml">Prototype xml</a></td>
+<td><a href="">QA plots</a></td></a></td>
+</tr>
+
+
