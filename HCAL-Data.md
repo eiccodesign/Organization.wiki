@@ -1,4 +1,4 @@
-## HCAL SETUP FOR THE SIMULAITON
+## HCAL SETUP FOR THE SIMULATION
 1. ATHENA model `hcal_forward_ATHENA.xml` was adopted. Copy of configuration file used can be found [here](https://github.com/bk806714/generate_data/tree/main/eic/hadron_endcap_copy).
 2. Single layer thickness (2.34 cm) = Absorber (Steel235) thickness (2.0 cm) + Scintillator thickness (0.3 cm) +  Air thickness (0.04) 
   Steel235 = Fe (99.8%) + C (0.2%), density = 7.85 g/<text>cm&sup3;</text> 
@@ -31,6 +31,7 @@
 Data can be found at Borax: /usr/workspace/hip/eic/log10_Uniform_03-23/ECCE_HCAL_Files/
 ## Some saved models (graphnet) for reproducing it later on:
 Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Output 2D, model= Graphet
+The generation axis is along which axis the particles were fired. If along the proton axis, the data has to be rotated when training the model.
 #####  Model path at local UCR GPU: /media/miguel/Elements/ECCE_HCAL/ECCE_ECAL_HCAL_model_theta_10-30/new_models_1Doutput_09-08/results_4D_output2D_hcal_4W_60Fe_graphnet_FromMyDir/ECCE_20231017-1224_graphnet_4D
 ##### Data Used: hcal_pi+_log10continuous_1GeV-150GeV_10deg-30deg_07-21-23
 
@@ -40,6 +41,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <th>Directory</th>
     <th>Particle</th>
     <th>Angle</th>
+    <th>Generation axis</th>
     <th>Calo config</th>
     <th>Events</th>
     <th>Energy</th>
@@ -50,7 +52,8 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>hcal_pi+_log10continuous_1GeV-150GeV_10deg-30deg_07-21-23</td>
     <td>&pi;<sup>+</sup>4 W + 60 Fe</td>
     <td>10 - 30  deg</td>
-<td>ECAL+HCAL</td>
+    <td>proton axis</td>
+    <td>ECAL+HCAL</td>
     <td>1.1 Million events</td>
     <td>Continuous </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
@@ -61,7 +64,8 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>hcal_pi+_log10discrete_1GeV-150GeV_10deg-30deg_07-23-23</td>
     <td>&pi;<sup>+</sup>4 W + 60 Fe</td>
     <td>10 - 30  deg</td>
-<td>ECAL+HCAL</td>
+    <td>proton axis</td>
+    <td>ECAL+HCAL</td>
     <td> 0.5 million </td>
     <td>Discrete </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
@@ -73,7 +77,8 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>hcal_only_pi+_log10continuous_1GeV-150GeV_10deg-30deg_08-16-23</td>
     <td>&pi;<sup>+</sup> 4 W + 60 Fe</td>
     <td>10 - 30  deg</td>
-<td>Only HCAL</td>
+    <td>proton axis</td>
+    <td>Only HCAL</td>
     <td>1.5 Million events</td>
     <td>Continuous </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
@@ -85,7 +90,8 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>hcal_only_pi+_log10discrete_1GeV-150GeV_10deg-30deg_08-19-23</td>
     <td>&pi;<sup>+</sup> 4 W + 60 Fe</td>
     <td>10 - 30  deg</td>
-<td>Only HCAL</td>
+    <td>proton axis</td>
+    <td>Only HCAL</td>
     <td>1.5 Million events</td>
     <td>Discrete </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
@@ -96,7 +102,8 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>hcal_only_pi0_log10continuous_1GeV-150GeV_10deg-30deg_08-20-23</td>
     <td>&pi;<sup>0</sup> 4 W + 60 Fe</td>
     <td>10 - 30  deg</td>
-<td>Only HCAL</td>
+    <td>proton axis</td>
+    <td>Only HCAL</td>
     <td>1.5 Million events</td>
     <td>Continuous </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
@@ -106,7 +113,8 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>hcal_ecal_ECCE_64Fe_pi+_log10continuous_1GeV-150GeV_10deg-30deg_09-27-23</td>
     <td>&pi;<sup>+</sup> 0W + 64 Fe</td>
     <td>10 - 30  deg</td>
-<td>ECAL +  HCAL</td>
+    <td>proton axis</td>
+    <td>ECAL +  HCAL</td>
     <td>1.5 Million events</td>
     <td>Continuous </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
@@ -115,7 +123,8 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>hcal_ecal_ECCE_64Fe_pi+_log10discrete_1GeV-150GeV_10deg-30deg_09-29-23</td>
     <td>&pi;<sup>+</sup> 0W + 64 Fe</td>
     <td>10 - 30  deg</td>
-<td>ECAL + HCAL</td>
+    <td>proton axis</td>
+    <td>ECAL + HCAL</td>
     <td>0.5 Million events</td>
     <td>Discrete  </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
@@ -125,6 +134,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>insert_pi+_log10continuous_1GeV-150GeV_2.3deg-4.25deg_10-3-23</td>
     <td>&pi;<sup>+</sup>10 W + 54 Fe</td>
     <td>2.3 - 4.25  deg</td>
+    <td>proton axis</td>
     <td>ECAL + HCAL</td>
     <td>1. 2 Million events</td>
     <td>Continuous </td>
@@ -136,6 +146,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>insert_pi+_log10discrete_1GeV-150GeV_2.3deg-4.25deg_10-05-23</td>
     <td>&pi;<sup>+</sup>10 w + 54 Fe</td>
     <td>2.3 - 4.25  deg</td>
+    <td>proton axis</td>
     <td>ECAL + HCAL</td>
     <td>0.5 Million events</td>
     <td>Discrete </td>
@@ -146,6 +157,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>insert_64Fe_pi+_log10continuous_1GeV-150GeV_2.3deg-4.25deg_10-8-23</td>
     <td>&pi;<sup>+</sup>0 w + 64 Fe</td>
     <td>2.3 - 4.25  deg</td>
+    <td>proton axis</td>
     <td>ECAL + HCAL</td>
     <td>1. 2 Million events</td>
     <td>Continuous </td>
@@ -156,6 +168,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>insert_64Fe_pi+_log10discrete_1GeV-150GeV_2.3deg-4.25deg_10-8-23</td>
     <td>&pi;<sup>+</sup>0 w + 64 Fe</td>
     <td>2.3 - 4.25  deg</td>
+    <td>proton axis</td>
     <td>ECAL + HCAL</td>
     <td>0.5 Million events</td>
     <td>Discrete </td>
@@ -173,6 +186,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <th>Directory</th>
     <th>Particle</th>
     <th>Angle</th>
+    <th>Generation axis</th>
     <th>Events</th>
     <th>Energy</th>
 <th>Calo configuration</th>
@@ -181,6 +195,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_discrete_17deg_100_6k_1</td>
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 6k events</td>
     <td>Discrete Energy </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -191,6 +206,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_discrete_17deg_100_6k_2</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 6k events</td>
    <td>Discrete Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -200,6 +216,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_discrete_17deg_100_6k_3</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 6k events</td>
    <td>Discrete Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -208,6 +225,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_discrete_17deg_20_20k</td>
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
+    <td>proton axis</td>
     <td> 20 files each 20k events</td>
     <td>Discrete Energy </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -220,6 +238,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_Uniform_0-140 GeV_17deg_1</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 6k events</td>
    <td>Continuous Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -231,6 +250,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_100_6k_2-40deg_1</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>2 - 40 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 6k events</td>
    <td>Continuous Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -239,6 +259,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_100_6k_2-40deg_2</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>2 - 40 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 6k events</td>
    <td>Continuous Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -247,6 +268,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_100_6k_2-40deg_3</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>2 - 40 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 6k events</td>
    <td>Continuous Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -255,6 +277,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_100_6k_2-40deg_4</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>2 - 40 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 6k events</td>
    <td>Continuous Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -266,6 +289,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_e-_discrete_17deg_1</tdA>
     <td>e<sup>-</sup></td>
     <td>17 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 10k events</td>
    <td>Discrete Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -274,6 +298,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_e-_discrete_17deg_2</tdA>
     <td>e<sup>-</sup></td>
     <td>17 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 10k events</td>
    <td>Discrete Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -285,6 +310,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_100_10k_10-30deg_1</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>10 -30 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 10k events</td>
    <td>Continuous Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -293,6 +319,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_100_10k_10-30deg_2</tdA>
     <td>&pi;<sup>+</sup></td>
     <td>10 - 30 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 10k events</td>
    <td>Continuous Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -306,6 +333,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_e-_Uniform_0-95_17deg_1</tdA>
     <td>e<sup>-</sup></td>
     <td>17 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 10k events</td>
    <td>Continuous Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -315,6 +343,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_e-_Uniform_0-95_17deg_2</tdA>
     <td>e<sup>-</sup></td>
     <td>17 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 10k events</td>
    <td>Continuous Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
@@ -328,6 +357,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <th>Directory</th>
     <th>Particle</th>
     <th>Angle</th>
+    <th>Generation axis</th>
     <th>Events</th>
     <th>Energy</th>
 <th>Calo configuration</th>
@@ -337,6 +367,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_uniform_2.83deg_100_6k_1</td>
     <td>&pi;<sup>+</sup></td>
     <td>2.83 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 6k events</td>
     <td>Continuous Energy </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_insert.xml">hcal_forward_insert.xml</a></td>
@@ -345,6 +376,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_uniform_2.83deg_100_6k_2</td>
     <td>&pi;<sup>+</sup></td>
     <td>2.83 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 6k events</td>
     <td>Continuous Energy </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_insert.xml">hcal_forward_insert.xml</a></td>
@@ -353,6 +385,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_uniform_2.83deg_100_6k_3</td>
     <td>&pi;<sup>+</sup></td>
     <td>2.83 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 6k events</td>
     <td>Continuous Energy </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_insert.xml">hcal_forward_insert.xml</a></td>
@@ -364,6 +397,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_e-_uniform_2.83deg_100_10k_1</td>
     <td>e<sup>-</sup></td>
     <td>2.83 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 10k events</td>
     <td>Continuous Energy </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_insert.xml">hcal_forward_insert.xml</a></td>
@@ -372,6 +406,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_e-_uniform_2.83deg_100_10k_2</td>
     <td>e<sup>-</sup></td>
     <td>2.83 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 10k events</td>
     <td>Continuous Energy </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_insert.xml">hcal_forward_insert.xml</a></td>
@@ -385,6 +420,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <th>Directory</th>
     <th>Particle</th>
     <th>Angle</th>
+    <th>Generation axis</th>
     <th>Events</th>
     <th>Energy</th>
 <th>Calo configuration</th>
@@ -395,6 +431,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_152_10k_17deg_ECAL_1</td>
     <td>&pi;<sup>+</sup></td>
     <td>17 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 10k events</td>
     <td>Continuous Energy </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a> and 
@@ -409,6 +446,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_100_10k_10-30deg_ECAL_1</td>
     <td>&pi;<sup>+</sup></td>
     <td>10-30 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 10k events</td>
     <td>Continuous Energy </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a> and 
@@ -420,6 +458,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_pi+_100_10k_10-30deg_ECAL_2</td>
     <td>&pi;<sup>+</sup></td>
     <td>10-30 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 10k events</td>
     <td>Continuous Energy </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a> and 
@@ -430,6 +469,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
 <td>log10_pi+_100_10k_10-30-deg_ECAL_updated_1</td>
 <td>&pi;<sup>+</sup></td>
     <td>10-30 deg</td>
+    <td>proton axis</td>
     <td> 164 files each 10k events</td>
     <td>Continuous Energy </td>
  
@@ -442,6 +482,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
 <td>log10_pi+_100_6k_10_30deg_ECAL_discrete</td>
 <td>&pi;<sup>+</sup></td>
     <td>10-30 deg</td>
+    <td>proton axis</td>
     <td> 100 files each 10k events</td>
     <td>Discrete Energy </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a> and 
@@ -453,6 +494,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
 <td>log10_neutron_100_10k_10-30deg_ECAL_continuous</td>
 <td>neutron</td>
     <td>10-30 deg</td>
+    <td>proton axis</td>
     <td> 260 files each 6k events</td>
     <td>Continuous Energy </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a> and 
@@ -469,6 +511,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <th>Directory</th>
     <th>Particle</th>
     <th>Angle</th>
+    <th>Generation axis</th>
     <th>Events</th>
     <th>Energy</th>
     <th>Calo configuration</th>
@@ -478,6 +521,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_20GeV_mu-_Ecal_Only_10_5k_17deg</td>
     <td>&mu;<sup>-</sup></td>
     <td>17 deg</td>
+    <td>proton axis</td>
     <td> 10 files each 5k events</td>
     <td>Fixed energy 20 GeV </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a></td>
@@ -491,6 +535,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_20GeV_e-_Ecal_Only_20_5k_17deg</td>
     <td>e<sup>-</sup></td>
     <td>17 deg</td>
+    <td>proton axis</td>
     <td> 20 files each 5k events</td>
     <td>Fixed energy 20 GeV </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/ecal/ecal_forward_homogeneous.xml/">ecal_forward_homogeneous.xml</a></td>
@@ -506,6 +551,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <th>Directory</th>
     <th>Particle</th>
     <th>Angle</th>
+    <th>Generation axis</th>
     <th>Events</th>
     <th>Energy</th>
 <th>Calo configuration</th>
@@ -515,6 +561,7 @@ Config: HCAL (4W + 60Fe), Particle= pi(+), ECAL in front of HCAL, Input 4D, Outp
     <td>log10_20GeV_mu-_Hcal_Only_10_5k_17deg</td>
     <td>&mu;<sup>-</sup></td>
     <td>17 deg</td>
+    <td>proton axis</td>
     <td> 10 files each 5k events</td>
     <td>Fixed energy 20 GeV </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
