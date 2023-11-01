@@ -3,6 +3,8 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 * At UCR local gpu: /media/miguel/Elements/zdc_data/
 ## Some saved models (graphnet) for reproducing it later on:
 Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet, Events with theta <4 mrad were selected
+
+The generation axis is along which axis the particles were fired. If along the proton axis, the data has to be rotated when training the model.
 #####  Model path at local UCR GPU:
 /media/miguel/Elements/bishnu/zdc_models/results_4D_output2D_ZDC_64Fe_graphnet_FromMyDir_theta_lt4/ECCE_20231014-1641_graphnet_4D
 ##### Data Used: zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_08_18
