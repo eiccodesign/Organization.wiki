@@ -12,6 +12,7 @@ Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet
     <th>Directory</th>
     <th>Particle and absorber</th>
     <th>Angle</th>
+    <th>Generation axis</th>
     <th>Events</th>
     <th>Energy</th>
 <th>Readout</th>
@@ -22,6 +23,7 @@ Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet
     <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_08_18</td>
     <td>neutron (ZDC Fe)</td>
     <td>0.0 deg - 0.5 deg</td>
+    <td>e- axis</td>
     <td> 1.5 million events</td>
     <td> Continuous energy 10 GeV - 300 GeV </td>
 <td>staggered_h4</td>
@@ -34,6 +36,7 @@ Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet
     <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h3_08-23-23</td>
     <td>neutron (ZDC Fe)</td>
     <td>0.0 deg -0.5 deg</td>
+    <td>e- axis</td>
     <td> 1.5 million events</td>
     <td>Continuous energy 10 - 300 GeV </td>
 <td>staggered_h3</td>
@@ -45,6 +48,7 @@ Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet
     <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_unstaggered_08_26</td>
     <td>neutron (ZDC Fe) </td>
     <td>0.0 deg - 0.5 deg</td>
+    <td>e- axis</td>
     <td> 1.8 million events</td>
     <td>Continuous energy 10 - 300 GeV </td>
 <td>unstaggered</td>
@@ -56,6 +60,7 @@ Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet
     <td>zdc_neutron_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_08_29</td>
     <td>neutron (ZDC Fe)</td>
     <td>0.0 deg - 0.5 deg</td>
+    <td>e- axis</td>
     <td> 0.6 million events</td>
     <td>Discrete energy 10 - 300 GeV </td>
 <td>staggered_h4</td>
@@ -67,6 +72,7 @@ Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet
     <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_square_07-05</td>
     <td>neutron (ZDC Fe)</td>
     <td>0.0 deg - 0.5 deg</td>
+    <td>proton axis</td>
     <td> 1 million events</td>
     <td> Continuous energy 10 GeV - 300 GeV </td>
 <td>5 cm x 5 cm squares</td>
@@ -79,6 +85,7 @@ Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet
     <td>zdc_neutron_log2discrete_4GeV-256GeV_0.0deg-0.5deg_square_07-05</td>
     <td>neutron (ZDC Fe)</td>
     <td>0.0 deg - 0.5 deg</td>
+    <td>proton axis</td>
     <td> 1 million events</td>
     <td> Discrete energy 4 GeV - 256 GeV (2^N GeV)</td>
 <td>5 cm x 5 cm squares</td>
@@ -91,6 +98,7 @@ Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet
     <td>zdc_Pb_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_09_23</td>
     <td>neutron (ZDC Pb)</td>
     <td>0.0 deg - 0.5 deg</td>
+    <td>e- axis</td>
     <td> 1.2 million events</td>
     <td>Continuous energy 10 - 300 GeV </td>
 <td>staggered_h4</td>
@@ -102,6 +110,7 @@ Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet
     <td>zdc_Pb_neutron_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_09_23</td>
     <td> neutron (ZDC Pb)</td>
     <td>0.0 deg - 0.5 deg</td>
+    <td>e- axis</td>
     <td> 0.5 million events</td>
     <td>Discrete energy 10 - 300 GeV </td>
 <td>staggered_h4</td>
@@ -113,6 +122,7 @@ Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet
     <td>zdc_pi0_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_10_23</td>
     <td>&pi;<sup>0</sup>  (ZDC Fe)</td>
     <td>0.0 deg - 0.5 deg</td>
+    <td>e- axis</td>
     <td> 1.5 million events</td>
     <td> Continuous energy 10 GeV - 300 GeV </td>
 <td>staggered_h4</td>
@@ -124,6 +134,7 @@ Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet
 <td>zdc_pi0_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_10_12</td>
 <td>&pi;<sup>0</sup> (ZDC Fe)</td>
 <td>0.0 deg -0.5 deg</td>
+<td>e- axis</td>
 <td> 0.7 million events</td>
  <td>Continuous energy 10 - 300 GeV </td>
 <td>staggered_h4</td>
@@ -136,6 +147,7 @@ Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet
     <td>zdc_gamma_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_10_14</td>
     <td>&gamma;(ZDC Fe)</td>
     <td>0.0 deg - 0.5 deg</td>
+    <td>e- axis</td>
     <td> 1.5 million events</td>
     <td> Continuous energy 10 GeV - 300 GeV </td>
 <td>staggered_h4</td>
@@ -147,6 +159,7 @@ Config: HCAL (64Fe),ZDC , Particle= neutron, Input 4D, Output 2D, model= Graphet
 <td>zdc_data/zdc_gamma_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_10_14</td>
 <td>&gamma;(ZDC Fe)</td>
 <td>0.0 deg -0.5 deg</td>
+<td>e- axis</td>
 <td> 0.7 million events</td>
  <td>Continuous energy 10 - 300 GeV </td>
 <td>staggered_h4</td>
