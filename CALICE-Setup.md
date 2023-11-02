@@ -8,7 +8,6 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <th>Angle</th>
     <th>Events</th>
     <th>Energy</th>
-<th>Readout</th>
 <th>configuration</th>
 <th>QA Plots</th>
 <tr>
@@ -17,7 +16,6 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td>10.0 deg - 30 deg</td>
     <td> 1.5 million events</td>
     <td> Continuous energy 1 GeV - 150 GeV </td>
-<td>staggered_h4</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/calice_Fe_hcal.xml">CALICE SETUP</a></td>
 <td><a href="https://drive.google.com/file/d/1Bi7GlBjJ7rBcn9BYVw_rF9-4-BY42GOn/view?usp=drive_link">QA plots</a></td></a></td>
 
@@ -29,7 +27,6 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td>10.0 deg - 30 deg</td>
     <td> 1.5 million events</td>
     <td> Discrete energy 1 GeV - 150 GeV </td>
-<td>staggered_h4</td>
 <td><a href="https://drive.google.com/file/d/1idvqoYETJ8ucIlQjh6xOQSYuIFT92gZJ/view?usp=drive_link">CALICE SETUP</a></td>
 </a></td>
 </tr>
