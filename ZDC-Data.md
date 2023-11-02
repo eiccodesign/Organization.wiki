@@ -158,7 +158,7 @@ The generation axis is along which axis the particles were fired. If along the p
 </tr>
 
 <tr>
-<td>zdc_data/zdc_gamma_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_10_14</td>
+<td>zdc_gamma_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_10_14</td>
 <td>&gamma;(ZDC Fe)</td>
 <td>0.0 deg -0.5 deg</td>
 <td>e- axis</td>
@@ -169,5 +169,37 @@ The generation axis is along which axis the particles were fired. If along the p
 <td><a href="https://drive.google.com/file/d/1gTVNPVDyiuokJWR7UB-VdTwpo-5W-6au/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
-
+<tr>
+<td>Unstaggered photon </td>
+<td>&gamma;(ZDC Fe)</td>
+<td>0.0 deg -0.5 deg</td>
+<td>e- axis</td>
+<td> 0.7 million events</td>
+ <td>Continuous + Discrete energy 10 - 300 GeV </td>
+<td>Unstaggered</td>
+<td><a href="">zdc_untaggered</a></td>
+<td><a href="aa">QA plots</a></td></a></td>
+</tr>
+<tr>
+<td>Unstaggered photon </td>
+<td>Neutron;(ZDC Fe)</td>
+<td>0.0 deg -0.5 deg</td>
+<td>e- axis</td>
+<td> 0.7 million events</td>
+ <td>Discrete energy only 10 - 300 GeV </td>
+<td>Unstaggered</td>
+<td><a href="">zdc_untaggered</a></td>
+<td><a href="aa">QA plots</a></td></a></td>
+</tr>
+<tr>
+<td>staggered h3 </td>
+<td>Neutron;(ZDC Fe)</td>
+<td>0.0 deg -0.5 deg</td>
+<td>e- axis</td>
+<td> 0.7 million events</td>
+ <td>Discrete energy only 10 - 300 GeV </td>
+<td>Unstaggered</td>
+<td><a href="">zdc_untaggered</a></td>
+<td><a href="aa">QA plots</a></td></a></td>
+</tr>
 </table>
