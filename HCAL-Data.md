@@ -348,6 +348,18 @@ The generation axis is along which axis the particles were fired. If along the p
    <td>Continuous Energy</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
   </tr>
+<tr>
+    <td>log10_e-_Uniform_0-95_17deg_2</tdA>
+    <td>e<sup>-</sup></td>
+    <td>17 deg</td>
+    <td>proton axis</td>
+    <td> 100 files each 10k events</td>
+   <td>Continuous Energy</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ATHENA.xml">hcal_forward_ATHENA.xml</a></td>
+  </tr>
+
+
+
 </table>
 
 ### Data for HCAL INSERT (particle falls in HCAL INSERT ACCEPTANCE (DETECTOR IN SIMULATION HCAL and HCAL INSERT) 
