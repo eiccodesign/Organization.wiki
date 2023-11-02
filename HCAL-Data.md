@@ -175,6 +175,53 @@ The generation axis is along which axis the particles were fired. If along the p
 <td><a href="https://github.com/eiccodesign/eic_geometry/tree/5cc7c7492e76041627b2ff1cb862c6fc90143830">eic_geometry</a></td>
 <td><a href="https://drive.google.com/file/d/1E-_pSIOR9_kdqHU4mZBNzg7nTCHW-7lW/view?usp=drive_link">QAPlots</a></td>
 <tr>
+
+<tr>
+    <td>Needs to be generated/td>
+    <td>&pi;<sup>+</sup>0 W + 64 Fe</td>
+    <td>10 - 30  deg</td>
+    <td>proton axis</td>
+    <td>No  ECAL + HCAL only</td>
+    <td>1.5 Million events</td>
+    <td>Continuous </td>
+<td><a href="https://github.com/eiccodesign/eic_geometry/tree/5cc7c7492e76041627b2ff1cb862c6fc90143830">eic_geometry</a></td>
+<td><a "">QAPlots</a></td>
+<tr>
+<tr>
+    <td>Needs to be generated/td>
+    <td>&pi;<sup>+</sup>0 W + 64 Fe</td>
+    <td>10 - 30 deg</td>
+    <td>proton axis</td>
+    <td>No  ECAL Only HCAL</td>
+    <td>0.5 Million events</td>
+    <td>Discrete </td>
+<td><a href="https://github.com/eiccodesign/eic_geometry/tree/5cc7c7492e76041627b2ff1cb862c6fc90143830">eic_geometry</a></td>
+<td><a "">QAPlots</a></td>
+<tr>
+
+<tr>
+    <td>Needs to be generated/td>
+    <td>&pi;<sup>+</sup>0 W + 64 Fe</td>
+    <td>2.3 - 4.25  deg</td>
+    <td>proton axis</td>
+    <td>No  ECAL + HCAL only</td>
+    <td>1.5 Million events</td>
+    <td>Continuous + Discrete</td>
+<td><a href="https://github.com/eiccodesign/eic_geometry/tree/5cc7c7492e76041627b2ff1cb862c6fc90143830">eic_geometry</a></td>
+<td><a "">QAPlots</a></td>
+<tr>
+<tr>
+    <td>Needs to be generated/td>
+    <td>&pi;<sup>+</sup>10 W + 54 Fe</td>
+    <td>2.3 - 4.25 deg</td>
+    <td>proton axis</td>
+    <td>No  ECAL Only HCAL</td>
+    <td>0.5 Million events</td>
+    <td>Continuous + Discrete </td>
+<td><a href="https://github.com/eiccodesign/eic_geometry/tree/5cc7c7492e76041627b2ff1cb862c6fc90143830">eic_geometry</a></td>
+<td><a "">QAPlots</a></td>
+<tr>
+
 </table>
 
 
