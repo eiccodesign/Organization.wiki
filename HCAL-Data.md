@@ -202,7 +202,7 @@ The generation axis is along which axis the particles were fired. If along the p
 <td><a "aa">QAPlots</a></td>
 <tr>
 <tr>
-    <td><Needs to be generated</td>
+    <td>Needs to be generated</td>
     <td>&pi;<sup>+</sup>10 W + 54 Fe</td>
     <td>2.3 - 4.25 deg</td>
     <td>proton axis</td>
