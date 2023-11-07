@@ -1,6 +1,6 @@
 ##### Models can be found in the UCR local GPU path: /media/miguel/Elements/bishnu/Graphnet_models_Nov_2023/
 ##### Training and inference Files For HCAL/INSERT can be found in the UCR local GPU path: /media/miguel/Elements/ECCE_HCAL/
-#####Training and inference Files For ZDC can be found in the UCR local GPU path:  /media/miguel/Elements/zdc_data/
+##### Training and inference Files For ZDC can be found in the UCR local GPU path:  /media/miguel/Elements/zdc_data/
 ##### Training description:
 * MAE loss, 70 Epochs, learning rate 1e-3, Graphnet  
 
