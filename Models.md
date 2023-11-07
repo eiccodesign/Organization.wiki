@@ -1,7 +1,7 @@
 ### Models can be found in the UCR local GPU path: /media/miguel/Elements/bishnu/Graphnet_models_Nov_2023/
 ### Training and inference Files For HCAL/INSERT can be found in the UCR local GPU path: /media/miguel/Elements/ECCE_HCAL/
 ###Training and inference Files For ZDC can be found in the UCR local GPU path:  /media/miguel/Elements/zdc_data/
-## Training description
+### Training description:
 * MAE loss, 70 Epochs, Graphnet  
 
 <table>
@@ -57,7 +57,6 @@
     <td>1</td>
   </tr>
 
-DONE DONE DONE. DONE. DONE 
 <tr>
     <td colspan="7" style="text-align: center;"> <strong> HCAL Only (No ECAL infront), Angle (10-30 deg), &pi; <sup>+</sup> Reg= Energy and Theta</strong></td>
 <tr>
@@ -99,7 +98,7 @@ DONE DONE DONE. DONE. DONE
     <td> 5.1e^-3</td>
     <td>1</td>
   </tr>
-DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE 
+
 <tr>
     <td colspan="7" style="text-align: center;"> <strong> HCAL + ECAL, Fixed Angle (17 deg), &pi; <sup>+</sup> Reg= Energy </strong></td>
 <tr>
@@ -192,7 +191,7 @@ DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE DONE
   </tr>
 
 
-DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE DONE DONE DONE. DONE. DONE 
+
 
 <tr>
     <td colspan="7"><strong>ECAL in front of HCAL, Angle (10 -30 deg), &pi; <sup>+</sup> , Regression=Energy and Theta </strong></td>
