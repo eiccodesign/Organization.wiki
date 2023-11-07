@@ -86,7 +86,7 @@
 
 <tr>
 <td>ZDC H4(staggered)</td>
-<td>Neutron></td>
+<td>Neutron</td>
 <td>64</td>
 <td>Graphnet</td>
 <td> 3D</td>
@@ -100,7 +100,7 @@
 
 <tr>
 <td>ZDC H4(staggered)</td>
-<td>Neutron></td>
+<td>Neutron</td>
 <td>64</td>
 <td>Graphnet</td>
 <td> 3D</td>
