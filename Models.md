@@ -1,13 +1,14 @@
-# We have two different setting in simulation: Data with HCAL only (no ECAL), and another with ECAL in front of HCAL
+# Models can be found in the UCR local GPU path: /media/miguel/Elements/bishnu/Graphnet_models_Nov_2023/
 <table>
   <tr>
     <th>Directory</th>
     <th>Model Type</th>
-    <th>Data File Used</th>
+    <th>Training Files</th>
+    <th>Inference Files</th>
     <th>Input Type</th>
-    <th>Train Loss</th>
-    <th>Val Loss</th>
-    <th>N Train Events (in Million)</th>
+    <th>Output di</th>
+    <th>ECAL status</th>
+    <th>Absorbers</th>
     <th></th>
   </tr>
 
