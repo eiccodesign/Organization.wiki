@@ -1,33 +1,32 @@
-### Models can be found in the UCR local GPU path: /media/miguel/Elements/bishnu/Graphnet_models_Nov_2023/
-### Training and inference Files For HCAL/INSERT can be found in the UCR local GPU path: /media/miguel/Elements/ECCE_HCAL/
-###Training and inference Files For ZDC can be found in the UCR local GPU path:  /media/miguel/Elements/zdc_data/
-### Training description:
-* MAE loss, 70 Epochs, Graphnet  
+##### Models can be found in the UCR local GPU path: /media/miguel/Elements/bishnu/Graphnet_models_Nov_2023/
+##### Training and inference Files For HCAL/INSERT can be found in the UCR local GPU path: /media/miguel/Elements/ECCE_HCAL/
+#####Training and inference Files For ZDC can be found in the UCR local GPU path:  /media/miguel/Elements/zdc_data/
+##### Training description:
+* MAE loss, 70 Epochs, learning rate 1e-3, Graphnet  
 
 <table>
   <tr>
-    <th>Directory</th>
+    <th>Model Directory</th>
     <th>Model Type</th>
     <th>Training Files</th>
     <th>Inference Files</th>
-    <th>Input Type</th>
+    <th>Z Seg</th>
     <th>Output di</th>
     <th>ECAL status</th>
     <th>Absorbers</th>
     <th></th>
   </tr>
 
+
 <tr>
-    <td colspan="7"> <strong> HCAL Only (No ECAL infront), Fixed Angle [17 deg (HCAL), 2.83 HCALI], &pi; <sup>+</sup>, Regression=Energy, Arch: 4 Layers, lr=1e-3, latent size=64  </strong></td>
-  </tr>
-<tr>
-    <td rowspan="1">HCAL_Only_Fixed_Angle/<br>results_4D_size64_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_Uniform_0-140Gev_17deg_1</td>
-    <td>4D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
+    <td>results_4D_output3D_hcal_4W_60Fe_graphnet/ECCE_20231104-1042_graphnet_4D</td>
+    <td>Graphnet</td>
+    <td>hcal_pi+_log10continuous_1GeV-150GeV_10deg-30deg_07-21-23</td>
+<td>hcal_pi+_log10discrete_1GeV-150GeV_10deg-30deg_08-23-23</td>
+    <td>64</td>
+    <td> 3D</td>
+    <td> Yes </td>
+    <td>4W + 60 Fe</td>
   </tr>
 <tr>
     <td rowspan="1">HCAL_Only_Fixed_Angle/<br>results_4D_size64_lre3_4Lay_pp_mae</td>
