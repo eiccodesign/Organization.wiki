@@ -14,7 +14,7 @@
 <th>ECAL status</th>
 <th>Absorbers</th>
 <th>Model Directory</th>
-<th>Preprocessed data</>
+<th>Preprocessed data</th>
 <th>Training Files</th>
 <th>Inference Files</th>
 </tr>
