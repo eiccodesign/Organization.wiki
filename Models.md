@@ -7,6 +7,7 @@
 <table>
   <tr>
     <th>Model Directory</th>
+<th>Detector</th>
     <th>Model Type</th>
     <th>Training Files</th>
     <th>Inference Files</th>
@@ -20,6 +21,7 @@
 
 <tr>
     <td>results_4D_output3D_hcal_4W_60Fe_graphnet/ECCE_20231104-1042_graphnet_4D</td>
+<td>HCAL></td>
     <td>Graphnet</td>
     <td>hcal_pi+_log10continuous_1GeV-150GeV_10deg-30deg_07-21-23</td>
 <td>hcal_pi+_log10discrete_1GeV-150GeV_10deg-30deg_08-23-23</td>
@@ -29,210 +31,49 @@
     <td>4W + 60 Fe</td>
   </tr>
 <tr>
-    <td rowspan="1">HCAL_Only_Fixed_Angle/<br>results_4D_size64_lre3_4Lay_pp_mae</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_Uniform_0-140Gev_17deg_1</td>
-    <td>4D, MAE </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
+ 
+<tr>
+    <td>results_4D_output3D_hcal_0W_64Fe_graphnet/ECCE_20231104-0738_graphnet_4D</td>
+<td>HCAL></td>
+    <td>Graphnet</td>
+    <td>hcal_ecal_ECCE_64Fe_pi+_log10continuous_1GeV-150GeV_10deg-30deg_09-27-23</td>
+<td>hcal_ecal_ECCE_64Fe_pi+_log10discrete_1GeV-150GeV_10deg-30deg_09-29-23</td>
+    <td>64</td>
+    <td> 3D</td>
+    <td> Yes </td>
+    <td>0W + 64 Fe</td>
   </tr>
-<tr>
-    <td rowspan="1">HCAL_Only_Fixed_Angle/<br>results_4D_size64_lre3_4Lay_pp_mae_hcali</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_uniform_2.83deg_100_6k_1</td>
-    <td>4D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-<tr>
-    <td rowspan="1">HCAL_Only_Fixed_Angle/<br>results_4D_size64_lre3_4Lay_pp_mae_hcali</td>
-    <td>Deep Sets</td>
-    <td>log10_e-_Uniform_0-95GeV_17deg_1</td>
-    <td>4D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-
-<tr>
-    <td colspan="7" style="text-align: center;"> <strong> HCAL Only (No ECAL infront), Angle (10-30 deg), &pi; <sup>+</sup> Reg= Energy and Theta</strong></td>
-<tr>
-<tr>
-    <td rowspan="1">HCAL_Only_range_angle/<br>results_4D_size64_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
-    <td>4D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-<tr>
-    <td rowspan="1">HCAL_Only_range_angle/<br>results_3D_size64_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
-    <td>3D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-
-<tr>
-    <td rowspan="1">HCAL_Only_range_angle/<br>results_2D_size64_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
-    <td>2D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-
-<tr>
-    <td rowspan="1">HCAL_Only_range_angle/<br>results_1D_size64_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
-    <td>1D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-
-<tr>
-    <td colspan="7" style="text-align: center;"> <strong> HCAL + ECAL, Fixed Angle (17 deg), &pi; <sup>+</sup> Reg= Energy </strong></td>
 <tr>
 
-
-<tr>
-    <td rowspan="1">ECAL_HCAL_Fixed_angle/<br>results_4D_size64_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
-    <td>4D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-
-<tr>
-    <td rowspan="1">ECAL_HCAL_Fixed_angle/<br>results_3D_size64_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
-    <td>3D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-
-<tr>
-    <td rowspan="1">ECAL_HCAL_Fixed_angle/<br>results_2D_size64_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
-    <td>2D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-<tr>
-    <td rowspan="1">ECAL_HCAL_Fixed_angle/<br>results_1D_size64_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
-    <td>1D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-<tr>
-    <td rowspan="1">ECAL_HCAL_Fixed_angle/<br>results_4D_size64_lre5_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
-    <td>4D lr=e<sup>-5</sup> </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-<tr>
-    <td rowspan="1">ECAL_HCAL_Fixed_angle/<br>results_4D_size64_lre4_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
-    <td>4D lr=e<sup>-4</sup> </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-
-<tr>
-    <td rowspan="1">ECAL_HCAL_Fixed_angle/<br>results_4D_size128_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
-    <td>4D lr=e<sup>-3</sup>, size = 128 </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-
-<tr>
-    <td rowspan="1">ECAL_HCAL_Fixed_angle/<br>results_4D_size128_lre3_8Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
-    <td>4D lr=e<sup>-3</sup>, size = 128, 8 layers </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-<tr>
-    <td rowspan="1">ECAL_HCAL_Fixed_angle/<br>results_4D_size64_lre3_8Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_17deg_ECAL_1</td>
-    <td>4D lr=e<sup>-3</sup>, size = 64, 8 layers </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
 
 
 
 
 <tr>
-    <td colspan="7"><strong>ECAL in front of HCAL, Angle (10 -30 deg), &pi; <sup>+</sup> , Regression=Energy and Theta </strong></td>
+    <td>results_4D_output3D_Hcal_4W_60Fe_zseg8/ECCE_20231105-2112_graphnet_4D</td>
+<td>HCAL></td>
+    <td>Graphnet</td>
+    <td>hcal_pi+_log10continuous_1GeV-150GeV_10deg-30deg_07-21-23</td>
+<td>hcal_pi+_log10discrete_1GeV-150GeV_10deg-30deg_08-23-23</td>
+    <td>8Z</td>
+    <td> 3D</td>
+    <td> Yes </td>
+    <td>4W + 60 Fe</td>
   </tr>
 <tr>
-    <td rowspan="1">ECAL_HCAL_range_angle/<br>results_4D_size64_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_10-30-deg_ECAL_updated_1</td>
-    <td>4D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
+ 
+<tr>
+    <td>results_4D_output3D_Hcal_0W_64Fe_zseg8/ECCE_20231105-2110_graphnet_4D</td>
+<td>HCAL></td>
+    <td>Graphnet</td>
+    <td>hcal_ecal_ECCE_64Fe_pi+_log10continuous_1GeV-150GeV_10deg-30deg_09-27-23</td>
+<td>hcal_ecal_ECCE_64Fe_pi+_log10discrete_1GeV-150GeV_10deg-30deg_09-29-23</td>
+    <td>8Z</td>
+    <td> 3D</td>
+    <td> Yes </td>
+    <td>0W + 64 Fe</td>
   </tr>
 <tr>
-    <td rowspan="1">ECAL_HCAL_range_angle/<br>results_3D_size64_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_10-30-deg_ECAL_updated_1</td>
-    <td>3D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-
-<tr>
-    <td rowspan="1">ECAL_HCAL_range_angle/<br>results_2D_size64_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_10-30-deg_ECAL_updated_1</td>
-    <td>2D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
-
-<tr>
-    <td rowspan="1">ECAL_HCAL_range_angle/<br>results_1D_size64_lre3_4Lay_pp_mse</td>
-    <td>Deep Sets</td>
-    <td>log10_pi+_100_10k_10-30-deg_ECAL_updated_1</td>
-    <td>1D </td>
-    <td> 1e^-3</td>
-    <td> 5.1e^-3</td>
-    <td>1</td>
-  </tr>
 
 </tr>
   
