@@ -143,12 +143,12 @@ The generation axis is along which axis the particles were fired. If along the p
 <tr>
 
 <tr>
-    <td>insert_pi+_log10discrete_1GeV-150GeV_2.3deg-4.25deg_10-05-23</td>
+    <td>insert_pi+_log10discrete_1GeV-150GeV_2.3deg-4.25deg_11-10-23</td>
     <td>&pi;<sup>+</sup>10 w + 54 Fe</td>
     <td>2.3 - 4.25  deg</td>
     <td>proton axis</td>
     <td>ECAL + HCAL</td>
-    <td>0.5 Million events</td>
+    <td>0.3 Million events</td>
     <td>Discrete </td>
 <td><a href="https://github.com/eiccodesign/eic_geometry/tree/5cc7c7492e76041627b2ff1cb862c6fc90143830">eic_geometry</a></td>
 <td><a href="https://drive.google.com/file/d/1cHKfPascWQnMgdkeaHgcEeVGWeGmpvvS/view?usp=drive_link">QAPlots</a></td>
