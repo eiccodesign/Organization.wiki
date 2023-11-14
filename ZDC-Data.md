@@ -166,7 +166,7 @@ The generation axis is along which axis the particles were fired. If along the p
  <td>Discrete energy 10 - 300 GeV </td>
 <td>staggered_h4</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
-<td><a href="">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1gTVNPVDyiuokJWR7UB-VdTwpo-5W-6au/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 <tr>
