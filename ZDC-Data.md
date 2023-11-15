@@ -146,21 +146,9 @@ The generation axis is along which axis the particles were fired. If along the p
 
 
 <tr>
-    <td>zdc_gamma_log10discrete_10_300GeV_0-0.23deg_staggered_h4_11_23</td>
-    <td>&gamma;(ZDC Fe)</td>
-    <td>0.0 mrad - 4 mrad</td>
-    <td>e- axis</td>
-    <td> 0.5 million events</td>
-    <td> Discrete energy 10 GeV - 300 GeV </td>
-<td>staggered_h4</td>
-<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
-<td><a href="https://drive.google.com/file/d/1gTVNPVDyiuokJWR7UB-VdTwpo-5W-6au/view?usp=drive_link"</a></td></a></td>
-</tr>
-
-<tr>
-<td>zdc_gamma_log10discrete_10_30deg_0-0.23deg_staggered_h4_11_23</td>
+<td>zdc_gamma_log10discrete_10_300GeV_0-0.23deg_staggered_h4_11_23</td>
 <td>&gamma;(ZDC Fe)</td>
-<td>0.0 deg -0.5 deg</td>
+<td>0.0 mrad - 4 mrad</td>
 <td>e- axis</td>
 <td> 0.5 million events</td>
  <td>Discrete energy 10 - 300 GeV </td>
