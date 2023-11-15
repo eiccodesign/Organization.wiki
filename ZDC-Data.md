@@ -202,4 +202,14 @@ The generation axis is along which axis the particles were fired. If along the p
 <td><a href="">zdc_staggered_h</a></td>
 <td><a href="aa">QA plots</a></td></a></td>
 </tr>
+<td>Need to be generated staggered h4 pi0 </td>
+<td>&pi;<sup>0</sup>;(ZDC Fe)</td>
+<td>0.0 deg -0.5 deg</td>
+<td>e- axis</td>
+<td> 1.5/0.5 million events</td>
+ <td>Continuous/Discrete energy 10 - 300 GeV </td>
+<td>staggered_h4</td>
+<td><a href="">zdc_staggered_h</a></td>
+<td><a href="aa">QA plots</a></td></a></td>
+</tr>
 </table>
