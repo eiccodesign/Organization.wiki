@@ -170,16 +170,19 @@ The generation axis is along which axis the particles were fired. If along the p
 </tr>
 
 <tr>
-<td>Needs to be generated Unstaggered photon </td>
+<td>zdc_gamma_log10discrete_10_300GeV_0-0.23deg_unstaggered_11_23</td>
 <td>&gamma;(ZDC Fe)</td>
-<td>0.0 deg -0.5 deg</td>
+<td>0.0 mrad - 4 mrad</td>
 <td>e- axis</td>
-<td> 1.5/0.5 million events</td>
- <td>Continuous + Discrete energy 10 - 300 GeV </td>
+<td> 0.5 million events</td>
+ <td>Discrete energy 10 - 300 GeV </td>
 <td>Unstaggered</td>
-<td><a href="">zdc_untaggered</a></td>
-<td><a href="aa">QA plots</a></td></a></td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_unstaggered.xml">zdc_untaggered</a></td>
+<td><a href="https://drive.google.com/file/d/19m7N8yH3vVUkfK3ukfvAWRiER0OY9EMa/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
+
+
+
 <tr>
 <td>Need to be generated Unstaggered photon </td>
 <td>Neutron;(ZDC Fe)</td>
