@@ -31,7 +31,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 </a></td>
 
 <tr>
-    <td>/media/miguel/Elements/calice_sim_data/calice_W_prototype_discrete_hcalsize_10-30deg_1-150GeV_pi+_11_11_23/</td>
+    <td>calice_W_prototype_discrete_hcalsize_10-30deg_1-150GeV_pi+_11_11_23/</td>
     <td>neutron CALICE (38 W layers) </td>
     <td>10.0 deg - 30 deg</td>
     <td> 0.5 million events</td>
