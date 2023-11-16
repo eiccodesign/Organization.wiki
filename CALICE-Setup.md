@@ -22,7 +22,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
 </tr>
 
 <tr>
-    <td>calice_Fe_log10continuous_Size_equal_to_ECCE_HCAL_10_30deg_1_90Gev_09_20</td>
+    <td>calice_pi+_log10discrete_1Gev_150GeV_10deg_30deg_Fe_09_23_size_6by6_hcal_size</td>
     <td>neutron CALICE (38 Fe layers) </td>
     <td>10.0 deg - 30 deg</td>
     <td> 1.5 million events</td>
