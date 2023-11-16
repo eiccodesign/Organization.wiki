@@ -28,7 +28,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td> 1.5 million events</td>
     <td> Discrete energy 1 GeV - 150 GeV </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/calice_Fe_hcal.xml">CALICE Fe-HCAL</a></td>
-<td><a href="https://drive.google.com/file/d/1idvqoYETJ8ucIlQjh6xOQSYuIFT92gZJ/view?usp=drive_link">CALICE SETUP</a></td>
+<td><a href="https://drive.google.com/file/d/1idvqoYETJ8ucIlQjh6xOQSYuIFT92gZJ/view?usp=drive_link">QA Plots</a></td>
 </a></td>
 
 <tr>
@@ -38,6 +38,7 @@ The copy of the cofiguration can be found [here ](https://github.com/bk806714/ge
     <td> 0.5 million events</td>
     <td> Discrete energy 1 GeV - 150 GeV </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/calice_W_hcal.xml">CALICE W_HCAL</a></td>
+<td><a href="">QA Plots</a></td>
 </a></td>
 
 </tr>
