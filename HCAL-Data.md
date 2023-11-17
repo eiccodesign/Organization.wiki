@@ -86,6 +86,46 @@ The generation axis is along which axis the particles were fired. If along the p
   </tr>
 
 
+
+<tr>
+    <td>hcal_only_pi+_0W_64Fe_log10continuous_1GeV-150GeV_10deg-30deg_11-14-23</td>
+    <td>&pi;<sup>+</sup> 0 W + 64 Fe</td>
+    <td>10 - 30  deg</td>
+    <td>proton axis</td>
+    <td>Only HCAL</td>
+    <td>1.5 Million events</td>
+    <td>Continuous </td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
+<td><a href="">Needs plotting</a></td>
+  </tr>
+
+<tr>
+    <td>insert_10W_54Fe_discrete_electron</td>
+    <td>e;<sup>-</sup> 10 W + 54 Fe</td>
+    <td>10 - 30  deg</td>
+    <td>proton axis</td>
+    <td>Only HCAL</td>
+    <td> 3k events</td>
+    <td>Fixed at 40 GeV </td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
+<td><a href="">Needs plotting</a></td>
+  </tr>
+
+
+<tr>
+    <td>insert_0W_64Fe_discrete_electron</td>
+    <td>e;<sup>-</sup> 0 W + 64 Fe</td>
+    <td>10 - 30  deg</td>
+    <td>proton axis</td>
+    <td>Only HCAL</td>
+    <td> 3k events</td>
+    <td>Fixed at 40 GeV </td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/compact/hcal/hcal_forward_ECCE.xml">hcal_forward_ECCE.xml</a></td>
+<td><a href="">Needs plotting</a></td>
+  </tr>
+
+
+
 <tr>
     <td>hcal_only_pi+_log10discrete_1GeV-150GeV_10deg-30deg_08-19-23</td>
     <td>&pi;<sup>+</sup> 4 W + 60 Fe</td>
