@@ -146,6 +146,20 @@ The generation axis is along which axis the particles were fired. If along the p
 
 
 <tr>
+<td>zdc_gamma_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_10_14</td>
+<td>&gamma;(ZDC Fe)</td>
+<td>0.0 mrad - 4 mrad</td>
+<td>e- axis</td>
+<td> 1.5 million events</td>
+ <td>Continuous energy 10 - 300 GeV </td>
+<td>staggered_h4</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
+<td><a href="">Need update</a></td></a></td>
+</tr>
+
+
+
+<tr>
 <td>zdc_gamma_log10discrete_10_300GeV_0-0.23deg_staggered_h4_11_23</td>
 <td>&gamma;(ZDC Fe)</td>
 <td>0.0 mrad - 4 mrad</td>
@@ -156,6 +170,22 @@ The generation axis is along which axis the particles were fired. If along the p
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
 <td><a href="https://drive.google.com/file/d/1gTVNPVDyiuokJWR7UB-VdTwpo-5W-6au/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
+
+
+
+<td>zdc_gamma_log10continuous_10_300GeV_0-0.23deg_unstaggered_11_23</td>
+<td>&gamma;(ZDC Fe)</td>
+<td>0.0 mrad - 4 mrad</td>
+<td>e- axis</td>
+<td> 1.5 million events</td>
+ <td>Continuous energy 10 - 300 GeV </td>
+<td>Unstaggered</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_unstaggered.xml">zdc_untaggered</a></td>
+<td><a href="">Need update</a></td></a></td>
+</tr>
+
+
+
 
 <tr>
 <td>zdc_gamma_log10discrete_10_300GeV_0-0.23deg_unstaggered_11_23</td>
