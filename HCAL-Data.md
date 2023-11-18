@@ -218,7 +218,7 @@ The generation axis is along which axis the particles were fired. If along the p
 
 <tr>
     <td>alldetectors_insert0W64Fe_pi+_log10continuous_1GeV-150GeV_2.3deg-4.25deg_11-16-23</td>
-    <td>&pi;<sup>+</sup>0 w + 64 Fe</td>
+    <td>&pi;<sup>+</sup>0 W + 64 Fe</td>
     <td>2.3 - 4.25  deg</td>
     <td>proton axis</td>
     <td>ECAL + HCAL + ECAL insert + HCal insert</td>
@@ -230,7 +230,7 @@ The generation axis is along which axis the particles were fired. If along the p
 
 <tr>
     <td>alldetectors_insert0W64Fe_pi+_log10discrete_1GeV-150GeV_2.3deg-4.25deg_11-16-23</td>
-    <td>&pi;<sup>+</sup>0 w + 64 Fe</td>
+    <td>&pi;<sup>+</sup>0 W + 64 Fe</td>
     <td>2.3 - 4.25  deg</td>
     <td>proton axis</td>
     <td>ECAL + HCAL + ECAL insert + HCal insert</td>
