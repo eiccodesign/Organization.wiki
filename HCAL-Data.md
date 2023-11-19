@@ -218,10 +218,10 @@ The generation axis is along which axis the particles were fired. If along the p
 
 <tr>
     <td>alldetectors_insert0W64Fe_pi+_log10continuous_1GeV-150GeV_2.3deg-4.25deg_11-16-23</td>
-    <td>&pi;<sup>+</sup>0 W + 64 Fe</td>
+    <td>&pi;<sup>+</sup></td>
     <td>2.3 - 4.25  deg</td>
     <td>proton axis</td>
-    <td>ECAL + HCAL + ECAL insert + HCal insert</td>
+    <td>ECAL + ECAL insert + HCAL (4W+60Fe) + HCAL insert (0W+64Fe)</td>
     <td>1.5 Million events</td>
     <td>Continuous </td>
 <td><a href="https://github.com/eiccodesign/eic_geometry/tree/f5d15b2339d5b796f51e9f49e5741b794271d31e">eic_geometry</a></td>
@@ -230,10 +230,10 @@ The generation axis is along which axis the particles were fired. If along the p
 
 <tr>
     <td>alldetectors_insert0W64Fe_pi+_log10discrete_1GeV-150GeV_2.3deg-4.25deg_11-16-23</td>
-    <td>&pi;<sup>+</sup>0 W + 64 Fe</td>
+    <td>&pi;<sup>+</sup></td>
     <td>2.3 - 4.25  deg</td>
     <td>proton axis</td>
-    <td>ECAL + HCAL + ECAL insert + HCal insert</td>
+    <td>ECAL + ECAL insert + HCAL (4W+60Fe) + HCAL insert (0W+64Fe)</td>
     <td>0.5 Million events</td>
     <td>Discrete </td>
 <td><a href="https://github.com/eiccodesign/eic_geometry/tree/f5d15b2339d5b796f51e9f49e5741b794271d31e">eic_geometry</a></td>
