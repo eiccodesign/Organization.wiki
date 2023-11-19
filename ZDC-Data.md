@@ -202,6 +202,32 @@ The generation axis is along which axis the particles were fired. If along the p
 
 
 <tr>
+<td>zdc_lyso_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_11_17</td>
+<td>neutron;(LYSO ZDC + ZDC Fe)</td>
+<td>0.0 deg - 0.5 deg</td>
+<td>e- axis</td>
+<td> 1.5 million events</td>
+<td>Continuous energy 10 - 300 GeV </td>
+<td>staggered_h4</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a>, <a href="https://github.com/eic/epic/blob/5877509602a4c27164c1821230f3f6da728ca7f5/compact/far_forward/ZDC_Crystal_LYSO.xml">LYSO ECal</a> </td>
+<td>Need QA plots</td>
+</tr>
+
+
+
+<tr>
+<td>zdc_lyso_neutron_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_11_17</td>
+<td>neutron;(LYSO ZDC + ZDC Fe)</td>
+<td>0.0 deg - 0.5 deg</td>
+<td>e- axis</td>
+<td> 0.5 million events</td>
+<td>Discrete energy 10 - 300 GeV </td>
+<td>staggered_h4</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a>, <a href="https://github.com/eic/epic/blob/5877509602a4c27164c1821230f3f6da728ca7f5/compact/far_forward/ZDC_Crystal_LYSO.xml">LYSO ECal</a> </td>
+<td>Need QA plots</td>
+</tr>
+
+<tr>
 <td>Need to be generated Unstaggered photon </td>
 <td>Neutron;(ZDC Fe)</td>
 <td>0.0 deg -0.5 deg</td>
