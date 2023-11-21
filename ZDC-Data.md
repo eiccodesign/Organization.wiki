@@ -202,9 +202,9 @@ The generation axis is along which axis the particles were fired. If along the p
 
 
 <tr>
-<td>zdc_lyso_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_11_17</td>
+<td>zdc_lyso_neutron_log10continuous_10GeV-300GeV_0.0deg-0.286deg_staggered_h4_11_20</td>
 <td>neutron;(LYSO ZDC + ZDC Fe)</td>
-<td>0.0 deg - 0.5 deg</td>
+<td>0.0 deg - 0.286 deg</td>
 <td>e- axis</td>
 <td> 1.5 million events</td>
 <td>Continuous energy 10 - 300 GeV </td>
@@ -216,9 +216,9 @@ The generation axis is along which axis the particles were fired. If along the p
 
 
 <tr>
-<td>zdc_lyso_neutron_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_11_17</td>
+<td>zdc_lyso_neutron_log10discrete_10GeV-300GeV_0.0deg-0.286deg_staggered_h4_11_20</td>
 <td>neutron;(LYSO ZDC + ZDC Fe)</td>
-<td>0.0 deg - 0.5 deg</td>
+<td>0.0 deg - 0.286 deg</td>
 <td>e- axis</td>
 <td> 0.5 million events</td>
 <td>Discrete energy 10 - 300 GeV </td>
