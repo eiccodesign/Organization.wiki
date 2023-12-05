@@ -18,7 +18,7 @@ Data are stored at UCR gpu: /media/miguel/Elements/klm_data
     <td>e- axis</td>
     <td> 1.6 million events</td>
     <td> Continuous energy 10 GeV - 150 GeV </td>
-<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/hcal_forward_klm.xml"></a>klm_xmlFile</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/hcal_forward_klm.xml">klm_xmlFile</a></td>
 <td><a href="">QA plots</a></td></a></td>
 </tr>
 
