@@ -19,7 +19,7 @@ Data are stored at UCR gpu: /media/miguel/Elements/klm_data
     <td> 1.6 million events</td>
     <td> Continuous energy 10 GeV - 150 GeV </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/hcal_forward_klm.xml">klm_xmlFile</a></td>
-<td><a href="">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1YqePx0XsfS5id2FE-eM8MiqGtHvnlBnG/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 <tr>
@@ -30,6 +30,6 @@ Data are stored at UCR gpu: /media/miguel/Elements/klm_data
     <td> 0.7 million events</td>
     <td> Discrete energy 10 GeV - 150 GeV </td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/hadron_endcap_copy/hcal_forward_klm.xml">klm_xmlFile</a></td>
-<td><a href="">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/19yj-STtCwZ2kFN3Soj3n7WLd1H33q_H9/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
  </table>
