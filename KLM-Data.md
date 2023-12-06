@@ -12,7 +12,7 @@ Data are stored at UCR gpu: /media/miguel/Elements/klm_data
 <th>QA Plots</th>
 
 <tr>
-    <td>klm_log10continuous_1-150GeV_pi+_10-30deg_12-04-23</td>
+    <td>klm_log10continuous_1-150GeV_pi+_10-30deg_12-05-23</td>
     <td>&pi;<sup>+</sup></td>
     <td>10.0 deg - 30.0 deg</td>
     <td>e- axis</td>
@@ -23,7 +23,7 @@ Data are stored at UCR gpu: /media/miguel/Elements/klm_data
 </tr>
 
 <tr>
-    <td>klm_log10discrete_1-150GeV_pi+_10-30deg_12-04-23</td>
+    <td>klm_log10discrete_1-150GeV_pi+_10-30deg_12-05-23</td>
     <td>&pi;<sup>+</sup></td>
     <td>10.0 deg - 30.0 deg</td>
     <td>e- axis</td>
