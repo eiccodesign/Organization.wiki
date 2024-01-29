@@ -12,7 +12,7 @@ The generation axis is along which axis the particles were fired. If along the p
 <table>
   <tr>
     <th>Directory</th>
-<th>HDF5 File</th>
+    <th>HDF5 File</th>
     <th>Particle and absorber</th>
     <th>Angle</th>
     <th>Generation axis</th>
@@ -23,16 +23,16 @@ The generation axis is along which axis the particles were fired. If along the p
 <th>QA Plots</th>
 
 <tr>
-    <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_08_18</td>
-<td>hdf5_files/zdc_neutron_64Fe_log10continuous_10-300GeV_0deg-0.5deg_h4_staggered.hdf5</td>
+    <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.3deg_staggered_h4_01_26_2024</td>
+    <td></td>
     <td>neutron (ZDC Fe)</td>
-    <td>0.0 deg - 0.5 deg</td>
+    <td>0.0 deg - 0.3 deg</td>
     <td>e- axis</td>
     <td> 1.5 million events</td>
     <td> Continuous energy 10 GeV - 300 GeV </td>
 <td>staggered_h4</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
-<td><a href="https://drive.google.com/file/d/1F8-YCYpQ6CmA8Oa6VAjUAEOIhRlQh1Xa/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/176GIl5NYJ6Kvlpwr7m8fmu7dddk_gGOp/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
  
 
@@ -63,16 +63,16 @@ The generation axis is along which axis the particles were fired. If along the p
 </tr>
 
 <tr>
-    <td>zdc_neutron_log10discrete_10GeV-300GeV_0.0deg-0.5deg_staggered_h4_08_29</td>
+    <td>zdc_neutron_log10discrete_10GeV-300GeV_0.0deg-0.3deg_staggered_h4_01_26_2024</td>
 <td> </td>
     <td>neutron (ZDC Fe)</td>
-    <td>0.0 deg - 0.5 deg</td>
+    <td>0.0 deg - 0.3 deg</td>
     <td>e- axis</td>
-    <td> 0.6 million events</td>
+    <td> 0.5 million events</td>
     <td>Discrete energy 10 - 300 GeV </td>
 <td>staggered_h4</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_staggered_h4.xml">zdc_staggered_h4</a></td>
-<td><a href="https://drive.google.com/file/d/1jWO54Bajj1HvWnziikx4cJjcjeSxzMOY/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/1VsUrIG6sPxYlpWITjtVl8RbRQARMJJ4c/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
   
 <tr>
