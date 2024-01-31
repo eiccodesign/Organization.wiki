@@ -50,16 +50,29 @@ The generation axis is along which axis the particles were fired. If along the p
 </tr>
 
 <tr>
-    <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.5deg_unstaggered_08_26</td>
+    <td>zdc_neutron_log10continuous_10GeV-300GeV_0.0deg-0.3deg_unstaggered_01_29_2024</td>
 <td> </td>
     <td>neutron (ZDC Fe) </td>
-    <td>0.0 deg - 0.5 deg</td>
+    <td>0.0 deg - 0.3 deg</td>
     <td>e- axis</td>
-    <td> 1.8 million events</td>
+    <td> 1.5 million events</td>
     <td>Continuous energy 10 - 300 GeV </td>
 <td>unstaggered</td>
 <td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_unstaggered.xml">zdc_unstaggered</a></td>
-<td><a href="https://drive.google.com/file/d/17ezY2t53xhkR-Jz-RrOxWlu5b0q5rVQi/view?usp=drive_link">QA plots</a></td></a></td>
+<td><a href="https://drive.google.com/file/d/19VfXMurmT5b1S13iXxQXJOcChInc1TFi/view?usp=drive_link">QA plots</a></td></a></td>
+</tr>
+
+<tr>
+    <td>zdc_neutron_log10discrete_10GeV-300GeV_0.0deg-0.3deg_unstaggered_01_29_2024</td>
+<td> </td>
+    <td>neutron (ZDC Fe) </td>
+    <td>0.0 deg - 0.3 deg</td>
+    <td>e- axis</td>
+    <td> 0.5 million events</td>
+    <td>Continuous energy 10 - 300 GeV </td>
+<td>unstaggered</td>
+<td><a href="https://github.com/bk806714/generate_data/blob/main/eic/zdc_config_files/xml/zdc_unstaggered.xml">zdc_unstaggered</a></td>
+<td><a href="https://drive.google.com/file/d/1FOCPHXgfFIZHGS9JspdA4ye1_hzgW_Dn/view?usp=drive_link">QA plots</a></td></a></td>
 </tr>
 
 <tr>
